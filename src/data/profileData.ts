@@ -321,8 +321,8 @@ export const EXPERIENCES: ExperienceItem[] = [
     num: '01',
     role: 'Generative AI Intern',
     org: 'Pivot AI',
-    period: '2026 · Ongoing',
-    status: 'ONGOING',
+    period: 'June – July 2026 (2 Months)',
+    status: 'COMPLETED',
     location: 'Remote · Applied Generative AI',
     summary:
       'Engineering generative AI applications, agentic workflows, and LLM-powered automation pipelines with production reliability and structured evaluation.',

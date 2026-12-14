@@ -176,7 +176,7 @@ export function HeroSection({ sync, onOpenCollab, onOpenResume }: HeroSectionPro
 
             <div className="stage-telemetry">
               <div className="telemetry-cell">
-                <span className="telemetry-label">Current Role</span>
+                <span className="telemetry-label">Recent Role</span>
                 <span className="telemetry-val">
                   {sync.linkedin.experiences[0]
                     ? `${sync.linkedin.experiences[0].role.replace('Generative AI', 'GenAI')} @ ${sync.linkedin.experiences[0].org}`
