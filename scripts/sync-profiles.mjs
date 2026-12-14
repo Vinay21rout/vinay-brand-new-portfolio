@@ -1,0 +1,199 @@
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT_DIR = path.resolve(__dirname, '..');
+const OUTPUT_PATH = path.join(ROOT_DIR, 'public', 'data', 'live-profile.json');
+
+const GITHUB_USERNAME = process.env.GITHUB_USERNAME || 'Vinay21rout';
+const LEETCODE_USERNAME = process.env.LEETCODE_USERNAME || 'Vinay21rout';
+
+const LEETCODE_QUERY = `
+  query getUserProfile($username: String!) {
+    matchedUser(username: $username) {
+      username
+      profile {
+        realName
+        userAvatar
+        ranking
+        aboutMe
+        school
+        skillTags
+      }
+      submitStatsGlobal {
+        acSubmissionNum {
+          difficulty
+          count
+          submissions
+        }
+      }
+      userCalendar {
+        streak
+        totalActiveDays
+      }
+    }
+    recentAcSubmissionList(username: $username, limit: 10) {
+      title
+      titleSlug
+      timestamp
+    }
+  }
+`;
+
+export async function fetchGitHubLive(username = GITHUB_USERNAME) {
+  const headers = {
+    'User-Agent': 'VinayPortfolioSync/1.0',
+    Accept: 'application/vnd.github+json',
+  };
+  if (process.env.GITHUB_TOKEN) {
+    headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  }
+
+  const [userRes, reposRes] = await Promise.all([
+    fetch(`https://api.github.com/users/${username}`, { headers }),
+    fetch(`https://api.github.com/users/${username}/repos?per_page=30&sort=updated`, { headers }),
+  ]);
+
+  if (!userRes.ok || !reposRes.ok) {
+    throw new Error(`GitHub API error: ${userRes.status}/${reposRes.status}`);
+  }
+
+  const user = await userRes.json();
+  const repos = await reposRes.json();
+
+  return {
+    username: user.login || username,
+    name: user.name || 'Vinay Kumar Rout',
+    bio: user.bio || '',
+    avatarUrl: user.avatar_url || 'https://avatars.githubusercontent.com/u/158459792?v=4',
+    publicReposCount: user.public_repos ?? repos.length,
+    followers: user.followers ?? 0,
+    following: user.following ?? 0,
+    repos: Array.isArray(repos)
+      ? repos.map((r) => ({
+          id: r.id,
+          name: r.name,
+          description: r.description,
+          html_url: r.html_url,
+          homepage: r.homepage,
+          language: r.language,
+          stargazers_count: r.stargazers_count,
+          forks_count: r.forks_count,
+          updated_at: r.updated_at,
+          fork: r.fork,
+        }))
+      : [],
+  };
+}
+
+export async function fetchLeetCodeLive(username = LEETCODE_USERNAME) {
+  const res = await fetch('https://leetcode.com/graphql', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Referer: `https://leetcode.com/u/${username}/`,
+      'User-Agent': 'VinayPortfolioSync/1.0',
+    },
+    body: JSON.stringify({
+      query: LEETCODE_QUERY,
+      variables: { username },
+    }),
+  });
+
+  if (!res.ok) {
+    throw new Error(`LeetCode GraphQL error: ${res.status}`);
+  }
+
+  const json = await res.json();
+  const user = json?.data?.matchedUser;
+  if (!user) {
+    throw new Error('LeetCode user not found in response');
+  }
+
+  const acList = user.submitStatsGlobal?.acSubmissionNum || [];
+  const byDiff = Object.fromEntries(acList.map((item) => [item.difficulty, item]));
+  const recentRaw = json?.data?.recentAcSubmissionList || [];
+
+  return {
+    username: user.username || username,
+    ranking: user.profile?.ranking ?? 0,
+    streak: user.userCalendar?.streak ?? 0,
+    totalActiveDays: user.userCalendar?.totalActiveDays ?? 0,
+    totalSolved: byDiff.All?.count ?? 0,
+    totalSubmissions: byDiff.All?.submissions ?? 0,
+    easy: {
+      solved: byDiff.Easy?.count ?? 0,
+      submissions: byDiff.Easy?.submissions ?? 0,
+      totalPool: 870,
+    },
+    medium: {
+      solved: byDiff.Medium?.count ?? 0,
+      submissions: byDiff.Medium?.submissions ?? 0,
+      totalPool: 1820,
+    },
+    hard: {
+      solved: byDiff.Hard?.count ?? 0,
+      submissions: byDiff.Hard?.submissions ?? 0,
+      totalPool: 810,
+    },
+    skillTags: Array.isArray(user.profile?.skillTags) ? user.profile.skillTags : [],
+    recentSolved: recentRaw.slice(0, 8).map((item) => ({
+      title: item.title,
+      slug: item.titleSlug,
+      difficulty: 'Accepted',
+      topic: item.timestamp
+        ? `Solved ${new Date(Number(item.timestamp) * 1000).toLocaleDateString('en-US', {
+            month: 'short',
+            day: 'numeric',
+          })}`
+        : 'Accepted',
+    })),
+  };
+}
+
+export async function collectLiveSnapshot(existingSnapshot = null) {
+  const [githubResult, leetcodeResult] = await Promise.allSettled([
+    fetchGitHubLive(),
+    fetchLeetCodeLive(),
+  ]);
+
+  const github =
+    githubResult.status === 'fulfilled' ? githubResult.value : existingSnapshot?.github ?? null;
+  const leetcode =
+    leetcodeResult.status === 'fulfilled'
+      ? leetcodeResult.value
+      : existingSnapshot?.leetcode ?? null;
+
+  return {
+    syncedAt: new Date().toISOString(),
+    sources: {
+      github: githubResult.status === 'fulfilled' ? 'live' : 'snapshot',
+      leetcode: leetcodeResult.status === 'fulfilled' ? 'live' : 'snapshot',
+      linkedin: 'curated-json',
+    },
+    github,
+    leetcode,
+  };
+}
+
+// Run as CLI when executed directly (`node scripts/sync-profiles.mjs`)
+const isDirectRun =
+  process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isDirectRun) {
+  let existing = null;
+  try {
+    existing = JSON.parse(await readFile(OUTPUT_PATH, 'utf8'));
+  } catch {
+    existing = null;
+  }
+
+  const next = await collectLiveSnapshot(existing);
+  await mkdir(path.dirname(OUTPUT_PATH), { recursive: true });
+  await writeFile(OUTPUT_PATH, `${JSON.stringify(next, null, 2)}\n`, 'utf8');
+
+  console.log(
+    `[sync-profiles] syncedAt=${next.syncedAt} github=${next.sources.github} (${next.github?.publicReposCount ?? 0} repos) leetcode=${next.sources.leetcode} (${next.leetcode?.totalSolved ?? 0} solved, streak=${next.leetcode?.streak ?? 0})`
+  );
+}

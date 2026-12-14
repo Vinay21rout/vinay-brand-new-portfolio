@@ -1,0 +1,41 @@
+name: Sync GitHub & LeetCode Live Profile
+
+on:
+  schedule:
+    # Runs automatically every 6 hours to pull latest LeetCode & GitHub stats
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Pull live GitHub & LeetCode data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Vinay21rout
+          LEETCODE_USERNAME: Vinay21rout
+        run: node scripts/sync-profiles.mjs
+
+      - name: Commit & push updated live snapshot if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet public/data/live-profile.json; then
+            git add public/data/live-profile.json
+            git commit -m "chore(sync): update live GitHub & LeetCode telemetry"
+            git push
+          else
+            echo "No changes in live profile snapshot."
+          fi

@@ -1,0 +1,86 @@
+{
+  "updatedAt": "2026-12-14",
+  "sourceNote": "Edit this file directly on GitHub (or via LinkedIn PDF export) to auto-update Experience, Education & Achievements without touching code.",
+  "headline": "GenAI Developer · Agentic AI Engineer · AI/ML Engineer",
+  "university": "O.P. Jindal University, Raigarh",
+  "degree": "B.Tech CSE (AI/ML Specialization)",
+  "gradYear": "2024 – 2028",
+  "cgpa": "9.1 / 10",
+  "classXii": "92% · Science PCM (CBSE), Kids Garden Secondary School (2024)",
+  "openTo": [
+    "Generative AI Development",
+    "Agentic AI Engineering",
+    "AI / ML Engineering",
+    "Business Process Automation"
+  ],
+  "experiences": [
+    {
+      "id": "pivot-ai",
+      "num": "01",
+      "role": "Generative AI Intern",
+      "org": "Pivot AI",
+      "period": "2026 · Ongoing",
+      "status": "ONGOING",
+      "location": "Remote · Applied Generative AI",
+      "summary": "Engineering generative AI applications, agentic workflows, and LLM-powered automation pipelines with production reliability and structured evaluation.",
+      "highlights": [
+        "Designing multi-step LLM and agentic workflows with LangGraph, LangChain, and tool calling",
+        "Integrating retrieval pipelines, prompt evaluation, and backend API services for applied AI features",
+        "Collaborating on real-world generative AI product iteration and deployment workflows"
+      ],
+      "stack": ["Generative AI", "LangGraph", "LangChain", "Python", "FastAPI"]
+    },
+    {
+      "id": "inamigos",
+      "num": "02",
+      "role": "Web Development Intern",
+      "org": "InAmigos Foundation",
+      "period": "May 2026 – June 2026",
+      "status": "COMPLETED",
+      "location": "Remote",
+      "summary": "Built modern responsive web applications leveraging AI-accelerated development workflows (Antigravity Stitch and Cursor AI), focusing on clean UI systems and API routing.",
+      "highlights": [
+        "Designed responsive interfaces translating user needs into scalable front-end flows",
+        "Integrated API routing and modern web tooling for rapid delivery cycles"
+      ],
+      "stack": ["HTML5", "CSS3", "JavaScript", "API Routing", "AI-Assisted Dev"]
+    },
+    {
+      "id": "edc-iitd",
+      "num": "03",
+      "role": "Campus Ambassador",
+      "org": "EDC, IIT Delhi",
+      "period": "Dec 2025 – Jan 2026",
+      "status": "COMPLETED",
+      "location": "O.P. Jindal University",
+      "summary": "Selected through a competitive process to champion entrepreneurship initiatives and coordinate cross-institutional student builder engagement at OPJU.",
+      "highlights": [
+        "Coordinated campus outreach and founder/builder community engagement",
+        "Represented Entrepreneurship Development Cell (IIT Delhi) programs on campus"
+      ],
+      "stack": ["Leadership", "Community Building", "Cross-Campus Ops"]
+    }
+  ],
+  "achievements": [
+    {
+      "code": "SIH_25",
+      "title": "Smart India Hackathon (SIH) 2025",
+      "detail": "Qualified internal round with applied AI system architecture."
+    },
+    {
+      "code": "HACK_7+",
+      "title": "7+ Online AI & Software Hackathons",
+      "detail": "Rapidly prototyped and shipped end-to-end GenAI products under tight deadlines."
+    },
+    {
+      "code": "30_DAYS",
+      "title": "30DaysOfAI & NeetCode Consistency",
+      "detail": "Public daily engineering logs on GitHub + 27-day active LeetCode streak."
+    },
+    {
+      "code": "CERTS",
+      "title": "DeepLearning.AI & Intellipaat",
+      "detail": "AI For Everyone (DeepLearning.AI, Coursera) & AI Bootcamp (Intellipaat)."
+    }
+  ]
+}
