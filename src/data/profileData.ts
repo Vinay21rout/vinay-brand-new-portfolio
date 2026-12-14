@@ -430,16 +430,16 @@ export const SKILL_GROUPS: SkillGroup[] = [
   {
     id: 'web',
     code: 'SYS_05',
-    title: 'Full-Stack Web & Tooling',
-    proficiency: 82,
+    title: 'Web Foundations & Dev Tooling',
+    proficiency: 80,
     items: [
-      'TypeScript',
-      'Next.js',
-      'React',
       'HTML5 & CSS3',
-      'Tailwind CSS',
+      'JavaScript',
+      'Streamlit & Gradio',
+      'FastAPI',
       'Git & GitHub Actions',
       'Docker & Vercel',
+      'VS Code & Jupyter',
     ],
   },
 ];
@@ -499,16 +499,16 @@ export const FAQ_ITEMS = [
   {
     num: '02',
     q: 'Are you open to internships or freelance product builds right now?',
-    a: 'Yes! I am actively open to Generative AI Developer, Agentic AI Engineer, AI/ML Engineering, and Business Process Automation internships—as well as select full-stack AI product builds.',
+    a: 'Yes! I am actively open to Generative AI Developer, Agentic AI Engineer, AI/ML Engineering, and Business Process Automation internships—as well as applied AI product builds.',
   },
   {
     num: '03',
-    q: 'Why combine GenAI engineering with TypeScript & Next.js?',
-    a: 'An intelligent model trapped in a notebook isn’t a product. Shipping apps like Aamantran Restaurant OS, Perplexity Browsing Agent, and CashFlow Copilot taught me how to pair LLM reasoning with fast, trustworthy interfaces.',
+    q: 'How do you take AI models beyond notebooks into real products?',
+    a: 'An intelligent model trapped in a notebook isn’t a product. I wrap LangGraph, CrewAI, and RAG pipelines with FastAPI backends, interactive Streamlit and Gradio interfaces, n8n workflows, and responsive HTML/CSS/JS frontends.',
   },
   {
     num: '04',
-    q: 'How is this portfolio wired to your GitHub & LeetCode?',
-    a: 'Your GitHub profile and repositories sync live via the public GitHub REST API (with a verified snapshot fallback), and your LeetCode problem breakdown, streak, and recent accepted submissions are pulled directly from your @Vinay21rout profile.',
+    q: 'What real-world experience do you bring to an AI team?',
+    a: 'I completed a 2-month Generative AI internship at Pivot AI (June–July 2026) and a Web Development internship at InAmigos Foundation, qualified for the SIH 2025 internal round, and shipped 7+ hackathon builds alongside a 9.1 CGPA in B.Tech CSE (AI/ML).',
   },
 ];

@@ -99,7 +99,7 @@ export function SkillsMatrix() {
             </div>
             <p className="chapter-sub" style={{ color: 'var(--text)' }}>
               Every layer from vector indexing and agent state graphs to FastAPI backends and
-              TypeScript interfaces. Try simulating one of Vinay&apos;s real pipelines on the right.
+              clean web interfaces. Try simulating one of Vinay&apos;s real pipelines on the right.
             </p>
           </div>
 

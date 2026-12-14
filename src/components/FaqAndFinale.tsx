@@ -334,7 +334,7 @@ export function FaqAndFinale({ onOpenCollab, onOpenResume }: FaqAndFinaleProps) 
               color: 'var(--muted)',
             }}
           >
-            <span>© 2026 {PROFILE.name}. Crafted with React, TypeScript &amp; Pixel Precision.</span>
+            <span>© 2026 {PROFILE.name}. GenAI Developer &amp; Agentic AI Engineer.</span>
             <span>OPJU Raigarh · CGPA 9.1 · India</span>
           </div>
 

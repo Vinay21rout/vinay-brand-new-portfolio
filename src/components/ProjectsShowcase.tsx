@@ -88,7 +88,7 @@ export function ProjectsShowcase({
             </div>
             <p className="chapter-sub" style={{ color: 'rgba(247,245,239,0.88)' }}>
               Multi-agent workflows, safe SQL compilers, real-time computer vision alerts, and
-              production Next.js web apps — click any card to inspect its system architecture.
+              production web apps — click any card to inspect its system architecture.
             </p>
           </div>
 
