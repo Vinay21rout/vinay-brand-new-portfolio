@@ -513,6 +513,14 @@
   top: 52%;
   height: 4px;
   background: var(--lime);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.42s steps(6);
+  transition-delay: calc(var(--delay, 0ms) + 220ms);
+}
+
+.strike-line.is-revealed::after {
+  transform: scaleX(1);
 }
 
 .manifesto-punch {
@@ -952,7 +960,14 @@
 
 .diff-fill {
   height: 100%;
-  transition: width 0.4s steps(8);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.55s steps(8);
+  transition-delay: 140ms;
+}
+
+.lc-panel.is-revealed .diff-fill {
+  transform: scaleX(1);
 }
 
 .diff-fill.easy { background: #10B981; }
@@ -1078,6 +1093,15 @@
 
 .pixel-block.filled {
   background: var(--blue);
+  opacity: 0.2;
+  transform: scaleY(0.5);
+  transition: opacity 0.22s steps(2), transform 0.22s steps(2);
+  transition-delay: calc(var(--block-idx, 0) * 45ms);
+}
+
+.skill-group-card.is-revealed .pixel-block.filled {
+  opacity: 1;
+  transform: scaleY(1);
 }
 
 .sim-console {

@@ -3,11 +3,12 @@ import { ArrowUpRight, FileText, Menu, X } from 'lucide-react';
 import { PROFILE } from '../data/profileData';
 
 interface NavbarProps {
+  activeChapter: string;
   onOpenCollab: () => void;
   onOpenResume: () => void;
 }
 
-export function Navbar({ onOpenCollab, onOpenResume }: NavbarProps) {
+export function Navbar({ activeChapter, onOpenCollab, onOpenResume }: NavbarProps) {
   const [compact, setCompact] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -27,10 +28,23 @@ export function Navbar({ onOpenCollab, onOpenResume }: NavbarProps) {
             <a href="#top" className="brand-mark" aria-label="Vinay Kumar Rout Home">
               {PROFILE.shortMark}
             </a>
-            {!compact && (
+            {!compact ? (
               <span className="brand-status">
                 <span className="status-dot" />
                 Open to AI/ML Internships
+              </span>
+            ) : (
+              <span
+                className="mono-tag"
+                style={{
+                  padding: '3px 8px',
+                  border: '1px solid var(--ink)',
+                  background: 'var(--bg)',
+                  color: 'var(--blue)',
+                  fontSize: '0.68rem',
+                }}
+              >
+                {activeChapter}
               </span>
             )}
           </div>

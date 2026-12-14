@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { ProjectItem } from './data/profileData';
 import { usePortfolioSync } from './hooks/usePortfolioSync';
+import { useScrollProgress, useScrollReveals } from './hooks/useScrollChoreography';
+import { ScrollProgressBar } from './components/ScrollProgressBar';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { ManifestoSection } from './components/ManifestoSection';
@@ -13,13 +15,19 @@ import { CollabModal, ProjectBlueprintModal, ResumeModal } from './components/Mo
 
 export function App() {
   const sync = usePortfolioSync('Vinay21rout');
+  const { progress, activeChapter } = useScrollProgress();
+  useScrollReveals([sync.repos.length, sync.linkedin.experiences.length]);
+
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
   const [collabOpen, setCollabOpen] = useState(false);
   const [resumeOpen, setResumeOpen] = useState(false);
 
   return (
     <>
+      <ScrollProgressBar progress={progress} />
+
       <Navbar
+        activeChapter={activeChapter}
         onOpenCollab={() => setCollabOpen(true)}
         onOpenResume={() => setResumeOpen(true)}
       />

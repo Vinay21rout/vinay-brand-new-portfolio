@@ -1,3 +1,4 @@
+import { CSSProperties } from 'react';
 import { PROFILE } from '../data/profileData';
 
 const CROSSED_ITEMS = [
@@ -17,22 +18,27 @@ const CHAPTERS = [
 
 export function ManifestoSection() {
   return (
-    <section className="manifesto-section surface-ink">
+    <section id="manifesto" className="manifesto-section surface-ink">
       <div className="container">
-        <div className="manifesto-terminal">
+        <div className="manifesto-terminal" data-reveal="left">
           <span>~/VINAY/THOUGHTS.TXT</span>
           <span style={{ opacity: 0.45 }}>// WHY THIS PORTFOLIO EXISTS</span>
         </div>
 
         <div className="manifesto-lines">
-          {CROSSED_ITEMS.map((line) => (
-            <div key={line} className="strike-line">
+          {CROSSED_ITEMS.map((line, idx) => (
+            <div
+              key={line}
+              className="strike-line"
+              data-reveal="left"
+              style={{ '--delay': `${idx * 110}ms` } as CSSProperties}
+            >
               {line}
             </div>
           ))}
         </div>
 
-        <div className="manifesto-punch">
+        <div className="manifesto-punch" data-reveal="" style={{ '--delay': '180ms' } as CSSProperties}>
           <div>
             <h2>I build AI systems that reason, verify &amp; ship.</h2>
             <p>{PROFILE.manifestoQuote}</p>

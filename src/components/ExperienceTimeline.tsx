@@ -1,3 +1,4 @@
+import { CSSProperties } from 'react';
 import { Award, Briefcase, GraduationCap } from 'lucide-react';
 import { PortfolioSyncState } from '../hooks/usePortfolioSync';
 import { PixelEdge } from './PixelEdge';
@@ -16,7 +17,7 @@ export function ExperienceTimeline({ sync }: ExperienceTimelineProps) {
 
       <section id="journey" className="chapter-section surface-ink">
         <div className="container">
-          <div className="chapter-head">
+          <div className="chapter-head" data-reveal="">
             <div>
               <div className="eyebrow-pill">
                 <span className="eyebrow-idx">04</span>
@@ -38,8 +39,13 @@ export function ExperienceTimeline({ sync }: ExperienceTimelineProps) {
 
           <div className="exp-layout">
             <div>
-              {experiences.map((exp) => (
-                <article key={exp.id} className="exp-card">
+              {experiences.map((exp, idx) => (
+                <article
+                  key={exp.id}
+                  className="exp-card"
+                  data-reveal="left"
+                  style={{ '--delay': `${idx * 90}ms` } as CSSProperties}
+                >
                   <div className="exp-card-head">
                     <span className="mono-tag" style={{ color: 'var(--lime)' }}>
                       <Briefcase size={13} style={{ verticalAlign: '-2px', marginRight: 6 }} />
@@ -92,7 +98,7 @@ export function ExperienceTimeline({ sync }: ExperienceTimelineProps) {
               ))}
             </div>
 
-            <aside>
+            <aside data-reveal="" style={{ '--delay': '120ms' } as CSSProperties}>
               <div className="way-box">
                 <div className="mono-tag" style={{ color: 'var(--lime)', marginBottom: 10 }}>
                   ENGINEERING PHILOSOPHY

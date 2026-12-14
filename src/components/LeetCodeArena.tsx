@@ -1,3 +1,4 @@
+import { CSSProperties } from 'react';
 import { ArrowUpRight, Code2, Flame, Github, RefreshCw } from 'lucide-react';
 import { PROFILE } from '../data/profileData';
 import { PortfolioSyncState } from '../hooks/usePortfolioSync';
@@ -25,7 +26,7 @@ export function LeetCodeArena({ sync }: LeetCodeArenaProps) {
 
       <section id="leetcode" className="chapter-section surface-lime">
         <div className="container">
-          <div className="chapter-head">
+          <div className="chapter-head" data-reveal="">
             <div>
               <div className="eyebrow-pill">
                 <span
@@ -81,7 +82,7 @@ export function LeetCodeArena({ sync }: LeetCodeArenaProps) {
           </div>
 
           <div className="leetcode-grid">
-            <div className="lc-panel">
+            <div className="lc-panel" data-reveal="left">
               <div
                 style={{
                   display: 'flex',
@@ -165,7 +166,11 @@ export function LeetCodeArena({ sync }: LeetCodeArenaProps) {
               </div>
             </div>
 
-            <div className="lc-panel">
+            <div
+              className="lc-panel"
+              data-reveal=""
+              style={{ '--delay': '120ms' } as CSSProperties}
+            >
               <div
                 style={{
                   display: 'flex',

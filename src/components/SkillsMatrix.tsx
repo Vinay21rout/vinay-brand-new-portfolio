@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { CSSProperties, useEffect, useState } from 'react';
 import { CheckCircle2, Play, RotateCcw, Terminal } from 'lucide-react';
 import { SKILL_GROUPS } from '../data/profileData';
 import { PixelEdge } from './PixelEdge';
@@ -85,7 +85,7 @@ export function SkillsMatrix() {
 
       <section id="stack" className="chapter-section surface-lavender">
         <div className="container">
-          <div className="chapter-head">
+          <div className="chapter-head" data-reveal="">
             <div>
               <div className="eyebrow-pill">
                 <span className="eyebrow-idx">05</span>
@@ -105,10 +105,15 @@ export function SkillsMatrix() {
 
           <div className="stack-layout">
             <div>
-              {SKILL_GROUPS.map((group) => {
+              {SKILL_GROUPS.map((group, gIdx) => {
                 const filledBlocks = Math.round(group.proficiency / 10);
                 return (
-                  <div key={group.id} className="skill-group-card">
+                  <div
+                    key={group.id}
+                    className="skill-group-card"
+                    data-reveal="left"
+                    style={{ '--delay': `${gIdx * 75}ms` } as CSSProperties}
+                  >
                     <div className="bento-top-row">
                       <span className="mono-tag" style={{ color: 'var(--blue)' }}>
                         {group.code}
@@ -126,6 +131,7 @@ export function SkillsMatrix() {
                         <div
                           key={i}
                           className={`pixel-block ${i < filledBlocks ? 'filled' : ''}`}
+                          style={{ '--block-idx': i } as CSSProperties}
                         />
                       ))}
                     </div>
@@ -141,7 +147,12 @@ export function SkillsMatrix() {
               })}
             </div>
 
-            <aside className="sim-console" aria-label="Interactive Agent Trace Simulator">
+            <aside
+              className="sim-console"
+              data-reveal="pop"
+              style={{ '--delay': '120ms' } as CSSProperties}
+              aria-label="Interactive Agent Trace Simulator"
+            >
               <div className="stage-chrome">
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
                   <Terminal size={14} color="#A6FF00" /> vinay?/agent-trace-sim

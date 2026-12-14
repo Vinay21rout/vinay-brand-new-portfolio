@@ -45,7 +45,7 @@ export function FaqAndFinale({ onOpenCollab, onOpenResume }: FaqAndFinaleProps) 
       <section id="faq" className="chapter-section" style={{ background: '#FFFFFF' }}>
         <div className="container">
           <div className="faq-layout">
-            <div>
+            <div data-reveal="left">
               <div className="eyebrow-pill">
                 <span className="eyebrow-idx">06</span>
                 <span>QUICK ANSWERS</span>
@@ -66,7 +66,7 @@ export function FaqAndFinale({ onOpenCollab, onOpenResume }: FaqAndFinaleProps) 
               </div>
             </div>
 
-            <div>
+            <div data-reveal="">
               {FAQ_ITEMS.map((item) => {
                 const isOpen = openFaq === item.num;
                 return (
@@ -97,7 +97,7 @@ export function FaqAndFinale({ onOpenCollab, onOpenResume }: FaqAndFinaleProps) 
       {/* FINALE SECTION */}
       <section className="finale-section surface-ink">
         <div className="container">
-          <div className="finale-inner">
+          <div className="finale-inner" data-reveal="">
             <div style={{ maxWidth: 740 }}>
               <div className="mono-tag" style={{ color: 'var(--lime)', marginBottom: 12 }}>
                 READY FOR GENAI · AGENTIC AI · ML INTERNSHIPS

@@ -1,7 +1,8 @@
-import { useMemo, useState } from 'react';
+import { CSSProperties, useMemo, useState } from 'react';
 import { ArrowRight, ArrowUpRight, ExternalLink, Github, Lock, Search, Sparkles } from 'lucide-react';
 import { PROJECTS, ProjectItem } from '../data/profileData';
 import { PortfolioSyncState } from '../hooks/usePortfolioSync';
+import { useScrollReveals } from '../hooks/useScrollChoreography';
 import { PixelEdge } from './PixelEdge';
 
 interface ProjectsShowcaseProps {
@@ -28,6 +29,8 @@ export function ProjectsShowcase({
   const [viewMode, setViewMode] = useState<'curated' | 'github'>('curated');
   const [category, setCategory] = useState<'All' | ProjectItem['category']>('All');
   const [query, setQuery] = useState('');
+
+  useScrollReveals([viewMode, category, query, sync.repos.length]);
 
   const featured = useMemo(() => PROJECTS.filter((p) => p.featured).slice(0, 4), []);
 
@@ -71,7 +74,7 @@ export function ProjectsShowcase({
       {/* CHAPTER 01: FLAGSHIP BENTO SPOTLIGHT (BLUE) */}
       <section id="flagship" className="chapter-section surface-blue">
         <div className="container">
-          <div className="chapter-head">
+          <div className="chapter-head" data-reveal="">
             <div>
               <div className="eyebrow-pill">
                 <span className="eyebrow-idx">01</span>
@@ -95,6 +98,8 @@ export function ProjectsShowcase({
                 key={project.id}
                 type="button"
                 className={`bento-card ${idx === 0 ? 'tall' : ''}`}
+                data-reveal="pop"
+                style={{ '--delay': `${idx * 70}ms` } as CSSProperties}
                 onClick={() => onSelectProject(project)}
               >
                 <div>
@@ -147,6 +152,8 @@ export function ProjectsShowcase({
             <button
               type="button"
               className={`bento-card locked ${lockedShake ? 'shake-nope' : ''}`}
+              data-reveal="pop"
+              style={{ '--delay': '280ms' } as CSSProperties}
               onClick={handleLockedClick}
             >
               <div>
@@ -183,7 +190,11 @@ export function ProjectsShowcase({
               </div>
             </button>
 
-            <div className="bento-card wide-cta">
+            <div
+              className="bento-card wide-cta"
+              data-reveal=""
+              style={{ '--delay': '320ms' } as CSSProperties}
+            >
               <div>
                 <div className="mono-tag" style={{ color: 'var(--lime)' }}>
                   OPEN TO INTERNSHIPS &amp; PRODUCT BUILDS
@@ -208,7 +219,7 @@ export function ProjectsShowcase({
       {/* CHAPTER 02: COMPLETE SHIPPED & GITHUB REPO EXPLORER (CREAM) */}
       <section id="explorer" className="chapter-section surface-bg">
         <div className="container">
-          <div className="chapter-head">
+          <div className="chapter-head" data-reveal="">
             <div>
               <div className="eyebrow-pill">
                 <span className="eyebrow-idx">02</span>
@@ -283,8 +294,13 @@ export function ProjectsShowcase({
               </div>
 
               <div className="projects-grid">
-                {filteredCurated.map((project) => (
-                  <article key={project.id} className="project-card">
+                {filteredCurated.map((project, idx) => (
+                  <article
+                    key={project.id}
+                    className="project-card"
+                    data-reveal=""
+                    style={{ '--delay': `${(idx % 6) * 55}ms` } as CSSProperties}
+                  >
                     <div>
                       <div className="bento-top-row">
                         <span className="mono-tag" style={{ color: 'var(--blue)' }}>
@@ -353,8 +369,13 @@ export function ProjectsShowcase({
 
           {viewMode === 'github' && (
             <div className="projects-grid">
-              {filteredRepos.map((repo) => (
-                <article key={repo.id} className="project-card">
+              {filteredRepos.map((repo, idx) => (
+                <article
+                  key={repo.id}
+                  className="project-card"
+                  data-reveal=""
+                  style={{ '--delay': `${(idx % 6) * 45}ms` } as CSSProperties}
+                >
                   <div>
                     <div className="bento-top-row">
                       <span className="mono-tag" style={{ color: 'var(--blue)' }}>
