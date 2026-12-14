@@ -84,7 +84,7 @@ export function HeroSection({ sync, onOpenCollab, onOpenResume }: HeroSectionPro
             <button
               type="button"
               className="card-link-btn"
-              onClick={() => void sync.refreshNow()}
+              onClick={() => void sync.refreshNow(true)}
               disabled={sync.isRefreshing}
               title="Pull fresh GitHub & LeetCode telemetry now"
             >

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-14T05:07:01.458Z",
+  "syncedAt": "2026-12-14T05:44:56.321Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -14,6 +14,18 @@
     "followers": 0,
     "following": 0,
     "repos": [
+      {
+        "id": 1495848882,
+        "name": "vinay-brand-new-portfolio",
+        "description": "Vinay Kumar Rout — GenAI & Agentic AI Engineer Portfolio (Auto-syncing GitHub, LeetCode & Profile)",
+        "html_url": "https://github.com/Vinay21rout/vinay-brand-new-portfolio",
+        "homepage": "https://vinay-brand-new-portfolio.vercel.app",
+        "language": "TypeScript",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "updated_at": "2026-12-14T05:18:03Z",
+        "fork": false
+      },
       {
         "id": 1494646790,
         "name": "neetcode-submissions",
@@ -60,18 +72,6 @@
         "stargazers_count": 0,
         "forks_count": 0,
         "updated_at": "2026-10-17T11:27:04Z",
-        "fork": false
-      },
-      {
-        "id": 1242152249,
-        "name": "Portfolio-website",
-        "description": null,
-        "html_url": "https://github.com/Vinay21rout/Portfolio-website",
-        "homepage": "https://portfolio-website-phi-amber-80.vercel.app",
-        "language": "HTML",
-        "stargazers_count": 0,
-        "forks_count": 0,
-        "updated_at": "2026-08-12T06:09:47Z",
         "fork": false
       },
       {

@@ -61,7 +61,7 @@ export interface PortfolioSyncState {
   };
   syncedAt: string;
   isRefreshing: boolean;
-  refreshNow: () => Promise<void>;
+  refreshNow: (forceFresh?: boolean) => Promise<void>;
 }
 
 const DEFAULT_LINKEDIN: LinkedInProfileState = {
@@ -91,7 +91,7 @@ export function usePortfolioSync(username = 'Vinay21rout'): PortfolioSyncState {
   const [syncedAt, setSyncedAt] = useState<string>(new Date().toISOString());
   const [isRefreshing, setIsRefreshing] = useState(false);
 
-  const runSync = useCallback(async () => {
+  const runSync = useCallback(async (forceFresh = false) => {
     setIsRefreshing(true);
 
     // 1. Always load LinkedIn curated JSON + GitHub Action live-profile.json baseline
@@ -137,7 +137,10 @@ export function usePortfolioSync(username = 'Vinay21rout'): PortfolioSyncState {
 
     // 2. Attempt real-time /api/sync (works in Vite dev & Vercel Serverless)
     try {
-      const apiRes = await fetch('/api/sync', { cache: 'no-store' });
+      const syncUrl = forceFresh
+        ? `/api/sync?fresh=1&t=${Date.now()}`
+        : `/api/sync?t=${Math.floor(Date.now() / 60000)}`;
+      const apiRes = await fetch(syncUrl, { cache: 'no-store' });
       if (!apiRes.ok) throw new Error('No /api/sync endpoint');
       const live = (await apiRes.json()) as {
         syncedAt?: string;

@@ -52,7 +52,7 @@ export async function fetchGitHubLive(username = GITHUB_USERNAME) {
 
   const [userRes, reposRes] = await Promise.all([
     fetch(`https://api.github.com/users/${username}`, { headers }),
-    fetch(`https://api.github.com/users/${username}/repos?per_page=30&sort=updated`, { headers }),
+    fetch(`https://api.github.com/users/${username}/repos?per_page=100&sort=updated`, { headers }),
   ]);
 
   if (!userRes.ok || !reposRes.ok) {

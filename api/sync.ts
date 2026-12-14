@@ -29,11 +29,18 @@ const LEETCODE_QUERY = `
   }
 `;
 
-export default async function handler(_req: unknown, res: {
-  setHeader: (name: string, value: string) => void;
-  status: (code: number) => { json: (body: unknown) => void };
-}) {
-  res.setHeader('Cache-Control', 's-maxage=900, stale-while-revalidate=3600');
+export default async function handler(
+  req: { url?: string },
+  res: {
+    setHeader: (name: string, value: string) => void;
+    status: (code: number) => { json: (body: unknown) => void };
+  }
+) {
+  const isFresh = typeof req?.url === 'string' && req.url.includes('fresh=1');
+  res.setHeader(
+    'Cache-Control',
+    isFresh ? 'no-store, max-age=0' : 's-maxage=30, stale-while-revalidate=60'
+  );
 
   const [ghResult, lcResult] = await Promise.allSettled([
     (async () => {
@@ -45,9 +52,10 @@ export default async function handler(_req: unknown, res: {
         headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
       }
       const [uRes, rRes] = await Promise.all([
-        fetch(`https://api.github.com/users/${GITHUB_USERNAME}`, { headers }),
-        fetch(`https://api.github.com/users/${GITHUB_USERNAME}/repos?per_page=30&sort=updated`, {
+        fetch(`https://api.github.com/users/${GITHUB_USERNAME}`, { headers, cache: 'no-store' }),
+        fetch(`https://api.github.com/users/${GITHUB_USERNAME}/repos?per_page=100&sort=updated`, {
           headers,
+          cache: 'no-store',
         }),
       ]);
       if (!uRes.ok || !rRes.ok) throw new Error('GitHub API error');
@@ -80,6 +88,7 @@ export default async function handler(_req: unknown, res: {
           query: LEETCODE_QUERY,
           variables: { username: LEETCODE_USERNAME },
         }),
+        cache: 'no-store',
       });
       if (!lcRes.ok) throw new Error('LeetCode API error');
       const json = (await lcRes.json()) as {

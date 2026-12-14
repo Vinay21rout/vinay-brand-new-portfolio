@@ -51,7 +51,7 @@ export function LeetCodeArena({ sync }: LeetCodeArenaProps) {
               <button
                 type="button"
                 className="btn-pixel btn-cream"
-                onClick={() => void sync.refreshNow()}
+                onClick={() => void sync.refreshNow(true)}
                 disabled={sync.isRefreshing}
               >
                 <RefreshCw
