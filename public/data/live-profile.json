@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-14T05:44:56.321Z",
+  "syncedAt": "2026-12-14T23:43:29.731Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -378,14 +378,14 @@
   },
   "leetcode": {
     "username": "Vinay21rout",
-    "ranking": 1939006,
+    "ranking": 1939896,
     "streak": 27,
     "totalActiveDays": 49,
-    "totalSolved": 87,
-    "totalSubmissions": 187,
+    "totalSolved": 88,
+    "totalSubmissions": 189,
     "easy": {
-      "solved": 62,
-      "submissions": 134,
+      "solved": 63,
+      "submissions": 136,
       "totalPool": 870
     },
     "medium": {
@@ -405,6 +405,12 @@
       "Frontend"
     ],
     "recentSolved": [
+      {
+        "title": "Reverse Linked List",
+        "slug": "reverse-linked-list",
+        "difficulty": "Accepted",
+        "topic": "Solved Dec 14"
+      },
       {
         "title": "Linked List Cycle",
         "slug": "linked-list-cycle",
@@ -446,12 +452,6 @@
         "slug": "reverse-string",
         "difficulty": "Accepted",
         "topic": "Solved Dec 12"
-      },
-      {
-        "title": "Valid Palindrome",
-        "slug": "valid-palindrome",
-        "difficulty": "Accepted",
-        "topic": "Solved Dec 11"
       }
     ]
   }
