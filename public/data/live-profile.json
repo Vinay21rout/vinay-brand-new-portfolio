@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-14T23:43:29.731Z",
+  "syncedAt": "2026-12-15T17:18:15.923Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -378,14 +378,14 @@
   },
   "leetcode": {
     "username": "Vinay21rout",
-    "ranking": 1939896,
+    "ranking": 1892667,
     "streak": 27,
-    "totalActiveDays": 49,
-    "totalSolved": 88,
-    "totalSubmissions": 189,
+    "totalActiveDays": 50,
+    "totalSolved": 90,
+    "totalSubmissions": 191,
     "easy": {
-      "solved": 63,
-      "submissions": 136,
+      "solved": 65,
+      "submissions": 138,
       "totalPool": 870
     },
     "medium": {
@@ -405,6 +405,18 @@
       "Frontend"
     ],
     "recentSolved": [
+      {
+        "title": "Remove Duplicates from Sorted List",
+        "slug": "remove-duplicates-from-sorted-list",
+        "difficulty": "Accepted",
+        "topic": "Solved Dec 15"
+      },
+      {
+        "title": "Remove Linked List Elements",
+        "slug": "remove-linked-list-elements",
+        "difficulty": "Accepted",
+        "topic": "Solved Dec 15"
+      },
       {
         "title": "Reverse Linked List",
         "slug": "reverse-linked-list",
@@ -438,18 +450,6 @@
       {
         "title": "Valid Palindrome II",
         "slug": "valid-palindrome-ii",
-        "difficulty": "Accepted",
-        "topic": "Solved Dec 12"
-      },
-      {
-        "title": "Squares of a Sorted Array",
-        "slug": "squares-of-a-sorted-array",
-        "difficulty": "Accepted",
-        "topic": "Solved Dec 12"
-      },
-      {
-        "title": "Reverse String",
-        "slug": "reverse-string",
         "difficulty": "Accepted",
         "topic": "Solved Dec 12"
       }
