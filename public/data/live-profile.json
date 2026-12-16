@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-15T17:18:15.923Z",
+  "syncedAt": "2026-12-16T08:12:56.454Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -380,12 +380,12 @@
     "username": "Vinay21rout",
     "ranking": 1892667,
     "streak": 27,
-    "totalActiveDays": 50,
-    "totalSolved": 90,
-    "totalSubmissions": 191,
+    "totalActiveDays": 51,
+    "totalSolved": 91,
+    "totalSubmissions": 192,
     "easy": {
-      "solved": 65,
-      "submissions": 138,
+      "solved": 66,
+      "submissions": 139,
       "totalPool": 870
     },
     "medium": {
@@ -405,6 +405,12 @@
       "Frontend"
     ],
     "recentSolved": [
+      {
+        "title": "Intersection of Two Linked Lists",
+        "slug": "intersection-of-two-linked-lists",
+        "difficulty": "Accepted",
+        "topic": "Solved Dec 16"
+      },
       {
         "title": "Remove Duplicates from Sorted List",
         "slug": "remove-duplicates-from-sorted-list",
@@ -446,12 +452,6 @@
         "slug": "merge-two-sorted-lists",
         "difficulty": "Accepted",
         "topic": "Solved Dec 13"
-      },
-      {
-        "title": "Valid Palindrome II",
-        "slug": "valid-palindrome-ii",
-        "difficulty": "Accepted",
-        "topic": "Solved Dec 12"
       }
     ]
   }
