@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T03:42:21.025Z",
+  "syncedAt": "2026-12-17T11:59:21.295Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -378,19 +378,19 @@
   },
   "leetcode": {
     "username": "Vinay21rout",
-    "ranking": 1877847,
+    "ranking": 1878753,
     "streak": 27,
-    "totalActiveDays": 51,
-    "totalSolved": 91,
-    "totalSubmissions": 192,
+    "totalActiveDays": 52,
+    "totalSolved": 92,
+    "totalSubmissions": 194,
     "easy": {
       "solved": 66,
       "submissions": 139,
       "totalPool": 870
     },
     "medium": {
-      "solved": 23,
-      "submissions": 48,
+      "solved": 24,
+      "submissions": 50,
       "totalPool": 1820
     },
     "hard": {
@@ -405,6 +405,12 @@
       "Frontend"
     ],
     "recentSolved": [
+      {
+        "title": "Two Sum II - Input Array Is Sorted",
+        "slug": "two-sum-ii-input-array-is-sorted",
+        "difficulty": "Accepted",
+        "topic": "Solved Dec 17"
+      },
       {
         "title": "Intersection of Two Linked Lists",
         "slug": "intersection-of-two-linked-lists",
@@ -446,12 +452,6 @@
         "slug": "two-sum",
         "difficulty": "Accepted",
         "topic": "Solved Dec 14"
-      },
-      {
-        "title": "Merge Two Sorted Lists",
-        "slug": "merge-two-sorted-lists",
-        "difficulty": "Accepted",
-        "topic": "Solved Dec 13"
       }
     ]
   }
