@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T11:42:35.355Z",
+  "syncedAt": "2026-12-18T16:59:24.770Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -380,12 +380,12 @@
     "username": "Vinay21rout",
     "ranking": 1864040,
     "streak": 27,
-    "totalActiveDays": 52,
-    "totalSolved": 92,
-    "totalSubmissions": 194,
+    "totalActiveDays": 53,
+    "totalSolved": 93,
+    "totalSubmissions": 197,
     "easy": {
-      "solved": 66,
-      "submissions": 139,
+      "solved": 67,
+      "submissions": 142,
       "totalPool": 870
     },
     "medium": {
@@ -405,6 +405,12 @@
       "Frontend"
     ],
     "recentSolved": [
+      {
+        "title": "Merge Strings Alternately",
+        "slug": "merge-strings-alternately",
+        "difficulty": "Accepted",
+        "topic": "Solved Dec 18"
+      },
       {
         "title": "Two Sum II - Input Array Is Sorted",
         "slug": "two-sum-ii-input-array-is-sorted",
@@ -444,12 +450,6 @@
       {
         "title": "Valid Anagram",
         "slug": "valid-anagram",
-        "difficulty": "Accepted",
-        "topic": "Solved Dec 14"
-      },
-      {
-        "title": "Two Sum",
-        "slug": "two-sum",
         "difficulty": "Accepted",
         "topic": "Solved Dec 14"
       }
