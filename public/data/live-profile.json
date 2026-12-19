@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T11:09:00.474Z",
+  "syncedAt": "2026-12-19T16:09:11.855Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -380,12 +380,12 @@
     "username": "Vinay21rout",
     "ranking": 1849630,
     "streak": 27,
-    "totalActiveDays": 53,
-    "totalSolved": 93,
-    "totalSubmissions": 197,
+    "totalActiveDays": 54,
+    "totalSolved": 94,
+    "totalSubmissions": 198,
     "easy": {
-      "solved": 67,
-      "submissions": 142,
+      "solved": 68,
+      "submissions": 143,
       "totalPool": 870
     },
     "medium": {
@@ -405,6 +405,12 @@
       "Frontend"
     ],
     "recentSolved": [
+      {
+        "title": "Palindrome Linked List",
+        "slug": "palindrome-linked-list",
+        "difficulty": "Accepted",
+        "topic": "Solved Dec 19"
+      },
       {
         "title": "Merge Strings Alternately",
         "slug": "merge-strings-alternately",
@@ -444,12 +450,6 @@
       {
         "title": "Linked List Cycle",
         "slug": "linked-list-cycle",
-        "difficulty": "Accepted",
-        "topic": "Solved Dec 14"
-      },
-      {
-        "title": "Valid Anagram",
-        "slug": "valid-anagram",
         "difficulty": "Accepted",
         "topic": "Solved Dec 14"
       }
