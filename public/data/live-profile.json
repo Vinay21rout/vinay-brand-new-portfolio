@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T03:39:31.151Z",
+  "syncedAt": "2026-12-25T12:45:09.749Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -10,10 +10,22 @@
     "name": "Vinay Kumar Rout",
     "bio": "Computer Vision | OpenCV | Python | Machine Learning | Learning by Building",
     "avatarUrl": "https://avatars.githubusercontent.com/u/158459792?v=4",
-    "publicReposCount": 30,
+    "publicReposCount": 31,
     "followers": 0,
     "following": 0,
     "repos": [
+      {
+        "id": 1510906222,
+        "name": "which-account",
+        "description": "Chrome extension that remembers which Google account you used to sign in to each site",
+        "html_url": "https://github.com/Vinay21rout/which-account",
+        "homepage": null,
+        "language": "JavaScript",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "updated_at": "2026-12-25T03:47:10Z",
+        "fork": false
+      },
       {
         "id": 1495848882,
         "name": "vinay-brand-new-portfolio",
@@ -378,7 +390,7 @@
   },
   "leetcode": {
     "username": "Vinay21rout",
-    "ranking": 1824103,
+    "ranking": 1824682,
     "streak": 27,
     "totalActiveDays": 55,
     "totalSolved": 95,
