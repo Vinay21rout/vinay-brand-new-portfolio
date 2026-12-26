@@ -277,7 +277,7 @@ export function FaqAndFinale({ onOpenCollab, onOpenResume }: FaqAndFinaleProps) 
                 </li>
                 <li>
                   <a href={PROFILE.leetcodeUrl} target="_blank" rel="noreferrer">
-                    LeetCode (87 Solved)
+                    LeetCode Profile (@{PROFILE.handle})
                   </a>
                 </li>
                 <li>

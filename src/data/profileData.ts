@@ -74,9 +74,9 @@ export const PROFILE = {
 };
 
 export const HERO_METRICS = [
-  { label: 'PUBLIC REPOS', value: '30', accent: 'lime' as const, detail: 'GitHub @Vinay21rout' },
+  { label: 'PUBLIC REPOS', value: '31', accent: 'lime' as const, detail: 'GitHub @Vinay21rout' },
   { label: 'CGPA (AI/ML)', value: '9.1', accent: 'blue' as const, detail: 'O.P. Jindal University' },
-  { label: 'LEETCODE SOLVED', value: '87', accent: 'lime' as const, detail: '27-day streak · 49 active days' },
+  { label: 'LEETCODE SOLVED', value: '95', accent: 'lime' as const, detail: '27-day streak · 55 active days' },
   { label: 'HACKATHONS', value: '7+', accent: 'lavender' as const, detail: 'SIH 2025 Internal Qualifier' },
 ];
 
@@ -448,11 +448,11 @@ export const LEETCODE_SNAPSHOT = {
   username: 'Vinay21rout',
   ranking: 1939006,
   streak: 27,
-  totalActiveDays: 49,
-  totalSolved: 87,
-  totalSubmissions: 187,
-  easy: { solved: 62, submissions: 134, totalPool: 870 },
-  medium: { solved: 23, submissions: 48, totalPool: 1820 },
+  totalActiveDays: 55,
+  totalSolved: 95,
+  totalSubmissions: 199,
+  easy: { solved: 68, submissions: 143, totalPool: 870 },
+  medium: { solved: 25, submissions: 51, totalPool: 1820 },
   hard: { solved: 2, submissions: 5, totalPool: 810 },
   skillTags: ['RAG', 'Backend', 'Prompt Engineering', 'Frontend'],
   recentSolved: [

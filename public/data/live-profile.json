@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T03:36:32.983Z",
+  "syncedAt": "2026-12-26T06:36:27.885Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -416,6 +416,3160 @@
       "Prompt Engineering",
       "Frontend"
     ],
+    "knownSolvedSlugs": [
+      "concatenation-of-array",
+      "contains-duplicate",
+      "count-the-digits-that-divide-a-number",
+      "design-linked-list",
+      "intersection-of-two-linked-lists",
+      "linked-list-cycle",
+      "merge-sorted-array",
+      "merge-strings-alternately",
+      "merge-two-sorted-lists",
+      "middle-of-the-linked-list",
+      "palindrome-linked-list",
+      "remove-duplicates-from-sorted-list",
+      "remove-linked-list-elements",
+      "remove-nth-node-from-end-of-list",
+      "reverse-linked-list",
+      "reverse-string",
+      "squares-of-a-sorted-array",
+      "sum-of-two-integers",
+      "two-sum",
+      "two-sum-ii-input-array-is-sorted",
+      "valid-anagram",
+      "valid-palindrome",
+      "valid-palindrome-ii",
+      "valid-parentheses"
+    ],
+    "topicBreakdown": [
+      {
+        "tag": "Array",
+        "count": 52,
+        "tier": "fundamental"
+      },
+      {
+        "tag": "Two Pointers",
+        "count": 22,
+        "tier": "fundamental"
+      },
+      {
+        "tag": "Hash Table",
+        "count": 22,
+        "tier": "intermediate"
+      },
+      {
+        "tag": "String",
+        "count": 20,
+        "tier": "fundamental"
+      },
+      {
+        "tag": "Math",
+        "count": 17,
+        "tier": "intermediate"
+      },
+      {
+        "tag": "Sorting",
+        "count": 14,
+        "tier": "fundamental"
+      },
+      {
+        "tag": "Linked List",
+        "count": 10,
+        "tier": "fundamental"
+      },
+      {
+        "tag": "Binary Search",
+        "count": 9,
+        "tier": "intermediate"
+      },
+      {
+        "tag": "Simulation",
+        "count": 8,
+        "tier": "fundamental"
+      },
+      {
+        "tag": "Bit Manipulation",
+        "count": 8,
+        "tier": "intermediate"
+      },
+      {
+        "tag": "Matrix",
+        "count": 7,
+        "tier": "fundamental"
+      },
+      {
+        "tag": "Stack",
+        "count": 6,
+        "tier": "fundamental"
+      }
+    ],
+    "calendarAnalytics": {
+      "days": [
+        {
+          "date": "2026-09-06",
+          "count": 0
+        },
+        {
+          "date": "2026-09-07",
+          "count": 0
+        },
+        {
+          "date": "2026-09-08",
+          "count": 0
+        },
+        {
+          "date": "2026-09-09",
+          "count": 0
+        },
+        {
+          "date": "2026-09-10",
+          "count": 0
+        },
+        {
+          "date": "2026-09-11",
+          "count": 0
+        },
+        {
+          "date": "2026-09-12",
+          "count": 0
+        },
+        {
+          "date": "2026-09-13",
+          "count": 0
+        },
+        {
+          "date": "2026-09-14",
+          "count": 0
+        },
+        {
+          "date": "2026-09-15",
+          "count": 0
+        },
+        {
+          "date": "2026-09-16",
+          "count": 0
+        },
+        {
+          "date": "2026-09-17",
+          "count": 0
+        },
+        {
+          "date": "2026-09-18",
+          "count": 0
+        },
+        {
+          "date": "2026-09-19",
+          "count": 0
+        },
+        {
+          "date": "2026-09-20",
+          "count": 0
+        },
+        {
+          "date": "2026-09-21",
+          "count": 0
+        },
+        {
+          "date": "2026-09-22",
+          "count": 0
+        },
+        {
+          "date": "2026-09-23",
+          "count": 0
+        },
+        {
+          "date": "2026-09-24",
+          "count": 0
+        },
+        {
+          "date": "2026-09-25",
+          "count": 0
+        },
+        {
+          "date": "2026-09-26",
+          "count": 0
+        },
+        {
+          "date": "2026-09-27",
+          "count": 0
+        },
+        {
+          "date": "2026-09-28",
+          "count": 0
+        },
+        {
+          "date": "2026-09-29",
+          "count": 0
+        },
+        {
+          "date": "2026-09-30",
+          "count": 0
+        },
+        {
+          "date": "2026-10-01",
+          "count": 0
+        },
+        {
+          "date": "2026-10-02",
+          "count": 0
+        },
+        {
+          "date": "2026-10-03",
+          "count": 1
+        },
+        {
+          "date": "2026-10-04",
+          "count": 0
+        },
+        {
+          "date": "2026-10-05",
+          "count": 0
+        },
+        {
+          "date": "2026-10-06",
+          "count": 0
+        },
+        {
+          "date": "2026-10-07",
+          "count": 0
+        },
+        {
+          "date": "2026-10-08",
+          "count": 0
+        },
+        {
+          "date": "2026-10-09",
+          "count": 0
+        },
+        {
+          "date": "2026-10-10",
+          "count": 0
+        },
+        {
+          "date": "2026-10-11",
+          "count": 0
+        },
+        {
+          "date": "2026-10-12",
+          "count": 0
+        },
+        {
+          "date": "2026-10-13",
+          "count": 0
+        },
+        {
+          "date": "2026-10-14",
+          "count": 0
+        },
+        {
+          "date": "2026-10-15",
+          "count": 0
+        },
+        {
+          "date": "2026-10-16",
+          "count": 0
+        },
+        {
+          "date": "2026-10-17",
+          "count": 0
+        },
+        {
+          "date": "2026-10-18",
+          "count": 0
+        },
+        {
+          "date": "2026-10-19",
+          "count": 0
+        },
+        {
+          "date": "2026-10-20",
+          "count": 0
+        },
+        {
+          "date": "2026-10-21",
+          "count": 0
+        },
+        {
+          "date": "2026-10-22",
+          "count": 0
+        },
+        {
+          "date": "2026-10-23",
+          "count": 0
+        },
+        {
+          "date": "2026-10-24",
+          "count": 0
+        },
+        {
+          "date": "2026-10-25",
+          "count": 0
+        },
+        {
+          "date": "2026-10-26",
+          "count": 0
+        },
+        {
+          "date": "2026-10-27",
+          "count": 0
+        },
+        {
+          "date": "2026-10-28",
+          "count": 0
+        },
+        {
+          "date": "2026-10-29",
+          "count": 0
+        },
+        {
+          "date": "2026-10-30",
+          "count": 0
+        },
+        {
+          "date": "2026-10-31",
+          "count": 0
+        },
+        {
+          "date": "2026-11-01",
+          "count": 0
+        },
+        {
+          "date": "2026-11-02",
+          "count": 0
+        },
+        {
+          "date": "2026-11-03",
+          "count": 0
+        },
+        {
+          "date": "2026-11-04",
+          "count": 0
+        },
+        {
+          "date": "2026-11-05",
+          "count": 0
+        },
+        {
+          "date": "2026-11-06",
+          "count": 0
+        },
+        {
+          "date": "2026-11-07",
+          "count": 0
+        },
+        {
+          "date": "2026-11-08",
+          "count": 0
+        },
+        {
+          "date": "2026-11-09",
+          "count": 0
+        },
+        {
+          "date": "2026-11-10",
+          "count": 1
+        },
+        {
+          "date": "2026-11-11",
+          "count": 3
+        },
+        {
+          "date": "2026-11-12",
+          "count": 0
+        },
+        {
+          "date": "2026-11-13",
+          "count": 0
+        },
+        {
+          "date": "2026-11-14",
+          "count": 0
+        },
+        {
+          "date": "2026-11-15",
+          "count": 0
+        },
+        {
+          "date": "2026-11-16",
+          "count": 0
+        },
+        {
+          "date": "2026-11-17",
+          "count": 0
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0
+        },
+        {
+          "date": "2026-11-20",
+          "count": 1
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0
+        },
+        {
+          "date": "2026-11-23",
+          "count": 0
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0
+        },
+        {
+          "date": "2026-12-07",
+          "count": 0
+        },
+        {
+          "date": "2026-12-08",
+          "count": 0
+        },
+        {
+          "date": "2026-12-09",
+          "count": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0
+        },
+        {
+          "date": "2026-12-11",
+          "count": 2
+        },
+        {
+          "date": "2026-12-12",
+          "count": 4
+        },
+        {
+          "date": "2026-12-13",
+          "count": 2
+        },
+        {
+          "date": "2026-12-14",
+          "count": 8
+        },
+        {
+          "date": "2026-12-15",
+          "count": 3
+        },
+        {
+          "date": "2026-12-16",
+          "count": 2
+        },
+        {
+          "date": "2026-12-17",
+          "count": 2
+        },
+        {
+          "date": "2026-12-18",
+          "count": 3
+        },
+        {
+          "date": "2026-12-19",
+          "count": 1
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
+        },
+        {
+          "date": "2026-12-22",
+          "count": 2
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0
+        },
+        {
+          "date": "2026-12-26",
+          "count": 0
+        }
+      ],
+      "weeklyVelocity": [
+        {
+          "label": "11-01",
+          "submissions": 0
+        },
+        {
+          "label": "11-08",
+          "submissions": 4
+        },
+        {
+          "label": "11-15",
+          "submissions": 1
+        },
+        {
+          "label": "11-22",
+          "submissions": 0
+        },
+        {
+          "label": "11-29",
+          "submissions": 0
+        },
+        {
+          "label": "12-06",
+          "submissions": 6
+        },
+        {
+          "label": "12-13",
+          "submissions": 21
+        },
+        {
+          "label": "12-20",
+          "submissions": 2
+        }
+      ],
+      "totalCalendarSubmissions": 280
+    },
+    "companyAnalysis": {
+      "sourceRepo": "https://github.com/liquidslr/leetcode-company-wise-problems",
+      "companiesAnalyzed": 23,
+      "trackedSolvedCount": 24,
+      "topCompany": {
+        "company": "Bloomberg",
+        "matchedCount": 16,
+        "totalProblems": 1202,
+        "coveragePct": 7.3,
+        "topicReadinessPct": 81,
+        "weightedScore": 281.8,
+        "topTopics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Two Pointers",
+          "Sorting",
+          "Dynamic Programming"
+        ],
+        "matchedProblems": [
+          {
+            "title": "Two Sum",
+            "slug": "two-sum",
+            "difficulty": "EASY",
+            "frequency": 100,
+            "topics": [
+              "Array",
+              "Hash Table"
+            ]
+          },
+          {
+            "title": "Valid Parentheses",
+            "slug": "valid-parentheses",
+            "difficulty": "EASY",
+            "frequency": 88.6,
+            "topics": [
+              "String",
+              "Stack",
+              "Bracket Sequences"
+            ]
+          },
+          {
+            "title": "Merge Sorted Array",
+            "slug": "merge-sorted-array",
+            "difficulty": "EASY",
+            "frequency": 78.1,
+            "topics": [
+              "Array",
+              "Two Pointers",
+              "Sorting"
+            ]
+          },
+          {
+            "title": "Valid Anagram",
+            "slug": "valid-anagram",
+            "difficulty": "EASY",
+            "frequency": 70.5,
+            "topics": [
+              "Hash Table",
+              "String",
+              "Sorting"
+            ]
+          },
+          {
+            "title": "Merge Two Sorted Lists",
+            "slug": "merge-two-sorted-lists",
+            "difficulty": "EASY",
+            "frequency": 70.2,
+            "topics": [
+              "Linked List",
+              "Recursion"
+            ]
+          },
+          {
+            "title": "Reverse Linked List",
+            "slug": "reverse-linked-list",
+            "difficulty": "EASY",
+            "frequency": 69.4,
+            "topics": [
+              "Linked List",
+              "Recursion"
+            ]
+          },
+          {
+            "title": "Valid Palindrome",
+            "slug": "valid-palindrome",
+            "difficulty": "EASY",
+            "frequency": 67.7,
+            "topics": [
+              "Two Pointers",
+              "String"
+            ]
+          },
+          {
+            "title": "Squares of a Sorted Array",
+            "slug": "squares-of-a-sorted-array",
+            "difficulty": "EASY",
+            "frequency": 60.1,
+            "topics": [
+              "Array",
+              "Two Pointers",
+              "Sorting"
+            ]
+          },
+          {
+            "title": "Linked List Cycle",
+            "slug": "linked-list-cycle",
+            "difficulty": "EASY",
+            "frequency": 59.1,
+            "topics": [
+              "Hash Table",
+              "Linked List",
+              "Two Pointers",
+              "Floyd's Cycle Finding Algorithm"
+            ]
+          },
+          {
+            "title": "Intersection of Two Linked Lists",
+            "slug": "intersection-of-two-linked-lists",
+            "difficulty": "EASY",
+            "frequency": 55.4,
+            "topics": [
+              "Hash Table",
+              "Linked List",
+              "Two Pointers"
+            ]
+          },
+          {
+            "title": "Contains Duplicate",
+            "slug": "contains-duplicate",
+            "difficulty": "EASY",
+            "frequency": 54.9,
+            "topics": [
+              "Array",
+              "Hash Table",
+              "Sorting"
+            ]
+          },
+          {
+            "title": "Palindrome Linked List",
+            "slug": "palindrome-linked-list",
+            "difficulty": "EASY",
+            "frequency": 51.5,
+            "topics": [
+              "Linked List",
+              "Two Pointers",
+              "Stack",
+              "Recursion"
+            ]
+          }
+        ],
+        "nextTargets": [
+          {
+            "title": "Merge Intervals",
+            "slug": "merge-intervals",
+            "difficulty": "MEDIUM",
+            "frequency": 98.8,
+            "topics": [
+              "Array",
+              "Sorting",
+              "Quicksort"
+            ]
+          },
+          {
+            "title": "Insert Delete GetRandom O(1)",
+            "slug": "insert-delete-getrandom-o1",
+            "difficulty": "MEDIUM",
+            "frequency": 91.6,
+            "topics": [
+              "Array",
+              "Hash Table",
+              "Math",
+              "Design"
+            ]
+          },
+          {
+            "title": "Number of Islands",
+            "slug": "number-of-islands",
+            "difficulty": "MEDIUM",
+            "frequency": 90.6,
+            "topics": [
+              "Array",
+              "Depth-First Search",
+              "Breadth-First Search",
+              "Union-Find"
+            ]
+          },
+          {
+            "title": "Longest Substring Without Repeating Characters",
+            "slug": "longest-substring-without-repeating-characters",
+            "difficulty": "MEDIUM",
+            "frequency": 90.3,
+            "topics": [
+              "Hash Table",
+              "String",
+              "Sliding Window"
+            ]
+          },
+          {
+            "title": "Trapping Rain Water",
+            "slug": "trapping-rain-water",
+            "difficulty": "HARD",
+            "frequency": 87.7,
+            "topics": [
+              "Array",
+              "Two Pointers",
+              "Dynamic Programming",
+              "Stack"
+            ]
+          }
+        ]
+      },
+      "companies": [
+        {
+          "company": "Bloomberg",
+          "matchedCount": 16,
+          "totalProblems": 1202,
+          "coveragePct": 7.3,
+          "topicReadinessPct": 81,
+          "weightedScore": 281.8,
+          "topTopics": [
+            "Array",
+            "Hash Table",
+            "String",
+            "Two Pointers",
+            "Sorting",
+            "Dynamic Programming"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 100,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 88.6,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Merge Sorted Array",
+              "slug": "merge-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 78.1,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Valid Anagram",
+              "slug": "valid-anagram",
+              "difficulty": "EASY",
+              "frequency": 70.5,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Merge Two Sorted Lists",
+              "slug": "merge-two-sorted-lists",
+              "difficulty": "EASY",
+              "frequency": 70.2,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 69.4,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 67.7,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Squares of a Sorted Array",
+              "slug": "squares-of-a-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 60.1,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Linked List Cycle",
+              "slug": "linked-list-cycle",
+              "difficulty": "EASY",
+              "frequency": 59.1,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Two Pointers",
+                "Floyd's Cycle Finding Algorithm"
+              ]
+            },
+            {
+              "title": "Intersection of Two Linked Lists",
+              "slug": "intersection-of-two-linked-lists",
+              "difficulty": "EASY",
+              "frequency": 55.4,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Two Pointers"
+              ]
+            },
+            {
+              "title": "Contains Duplicate",
+              "slug": "contains-duplicate",
+              "difficulty": "EASY",
+              "frequency": 54.9,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Palindrome Linked List",
+              "slug": "palindrome-linked-list",
+              "difficulty": "EASY",
+              "frequency": 51.5,
+              "topics": [
+                "Linked List",
+                "Two Pointers",
+                "Stack",
+                "Recursion"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "Merge Intervals",
+              "slug": "merge-intervals",
+              "difficulty": "MEDIUM",
+              "frequency": 98.8,
+              "topics": [
+                "Array",
+                "Sorting",
+                "Quicksort"
+              ]
+            },
+            {
+              "title": "Insert Delete GetRandom O(1)",
+              "slug": "insert-delete-getrandom-o1",
+              "difficulty": "MEDIUM",
+              "frequency": 91.6,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Math",
+                "Design"
+              ]
+            },
+            {
+              "title": "Number of Islands",
+              "slug": "number-of-islands",
+              "difficulty": "MEDIUM",
+              "frequency": 90.6,
+              "topics": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find"
+              ]
+            },
+            {
+              "title": "Longest Substring Without Repeating Characters",
+              "slug": "longest-substring-without-repeating-characters",
+              "difficulty": "MEDIUM",
+              "frequency": 90.3,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sliding Window"
+              ]
+            },
+            {
+              "title": "Trapping Rain Water",
+              "slug": "trapping-rain-water",
+              "difficulty": "HARD",
+              "frequency": 87.7,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Dynamic Programming",
+                "Stack"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Amazon",
+          "matchedCount": 16,
+          "totalProblems": 2020,
+          "coveragePct": 7.3,
+          "topicReadinessPct": 81,
+          "weightedScore": 277.7,
+          "topTopics": [
+            "Array",
+            "Hash Table",
+            "String",
+            "Two Pointers",
+            "Dynamic Programming",
+            "Sorting"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 100,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 80.2,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Merge Two Sorted Lists",
+              "slug": "merge-two-sorted-lists",
+              "difficulty": "EASY",
+              "frequency": 70.5,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Anagram",
+              "slug": "valid-anagram",
+              "difficulty": "EASY",
+              "frequency": 67.1,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Merge Sorted Array",
+              "slug": "merge-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 65.2,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 61.6,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 60.7,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Palindrome Linked List",
+              "slug": "palindrome-linked-list",
+              "difficulty": "EASY",
+              "frequency": 59,
+              "topics": [
+                "Linked List",
+                "Two Pointers",
+                "Stack",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Two Sum II - Input Array Is Sorted",
+              "slug": "two-sum-ii-input-array-is-sorted",
+              "difficulty": "MEDIUM",
+              "frequency": 57.4,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Binary Search"
+              ]
+            },
+            {
+              "title": "Linked List Cycle",
+              "slug": "linked-list-cycle",
+              "difficulty": "EASY",
+              "frequency": 57.2,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Two Pointers",
+                "Floyd's Cycle Finding Algorithm"
+              ]
+            },
+            {
+              "title": "Remove Nth Node From End of List",
+              "slug": "remove-nth-node-from-end-of-list",
+              "difficulty": "MEDIUM",
+              "frequency": 54.7,
+              "topics": [
+                "Linked List",
+                "Two Pointers"
+              ]
+            },
+            {
+              "title": "Contains Duplicate",
+              "slug": "contains-duplicate",
+              "difficulty": "EASY",
+              "frequency": 53.8,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Sorting"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "LRU Cache",
+              "slug": "lru-cache",
+              "difficulty": "MEDIUM",
+              "frequency": 97.2,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Design",
+                "Doubly-Linked List"
+              ]
+            },
+            {
+              "title": "Trapping Rain Water",
+              "slug": "trapping-rain-water",
+              "difficulty": "HARD",
+              "frequency": 92.9,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Dynamic Programming",
+                "Stack"
+              ]
+            },
+            {
+              "title": "Number of Islands",
+              "slug": "number-of-islands",
+              "difficulty": "MEDIUM",
+              "frequency": 92.8,
+              "topics": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find"
+              ]
+            },
+            {
+              "title": "Group Anagrams",
+              "slug": "group-anagrams",
+              "difficulty": "MEDIUM",
+              "frequency": 87.6,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Longest Substring Without Repeating Characters",
+              "slug": "longest-substring-without-repeating-characters",
+              "difficulty": "MEDIUM",
+              "frequency": 87,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sliding Window"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Google",
+          "matchedCount": 16,
+          "totalProblems": 2289,
+          "coveragePct": 7.3,
+          "topicReadinessPct": 83,
+          "weightedScore": 269.7,
+          "topTopics": [
+            "Array",
+            "Hash Table",
+            "String",
+            "Two Pointers",
+            "Dynamic Programming",
+            "Math"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 100,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 72.3,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Merge Sorted Array",
+              "slug": "merge-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 65.4,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Concatenation of Array",
+              "slug": "concatenation-of-array",
+              "difficulty": "EASY",
+              "frequency": 59.3,
+              "topics": [
+                "Array",
+                "Simulation"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 58.6,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Merge Two Sorted Lists",
+              "slug": "merge-two-sorted-lists",
+              "difficulty": "EASY",
+              "frequency": 57.3,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 55.3,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Valid Anagram",
+              "slug": "valid-anagram",
+              "difficulty": "EASY",
+              "frequency": 54,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Merge Strings Alternately",
+              "slug": "merge-strings-alternately",
+              "difficulty": "EASY",
+              "frequency": 50.3,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Contains Duplicate",
+              "slug": "contains-duplicate",
+              "difficulty": "EASY",
+              "frequency": 50.1,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Remove Nth Node From End of List",
+              "slug": "remove-nth-node-from-end-of-list",
+              "difficulty": "MEDIUM",
+              "frequency": 47.8,
+              "topics": [
+                "Linked List",
+                "Two Pointers"
+              ]
+            },
+            {
+              "title": "Palindrome Linked List",
+              "slug": "palindrome-linked-list",
+              "difficulty": "EASY",
+              "frequency": 45,
+              "topics": [
+                "Linked List",
+                "Two Pointers",
+                "Stack",
+                "Recursion"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "Trapping Rain Water",
+              "slug": "trapping-rain-water",
+              "difficulty": "HARD",
+              "frequency": 75.8,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Dynamic Programming",
+                "Stack"
+              ]
+            },
+            {
+              "title": "Add Two Numbers",
+              "slug": "add-two-numbers",
+              "difficulty": "MEDIUM",
+              "frequency": 74.6,
+              "topics": [
+                "Linked List",
+                "Math",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Longest Consecutive Sequence",
+              "slug": "longest-consecutive-sequence",
+              "difficulty": "MEDIUM",
+              "frequency": 74.1,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Union-Find"
+              ]
+            },
+            {
+              "title": "Longest Substring Without Repeating Characters",
+              "slug": "longest-substring-without-repeating-characters",
+              "difficulty": "MEDIUM",
+              "frequency": 73.8,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sliding Window"
+              ]
+            },
+            {
+              "title": "3Sum",
+              "slug": "3sum",
+              "difficulty": "MEDIUM",
+              "frequency": 73.3,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Meta",
+          "matchedCount": 14,
+          "totalProblems": 1373,
+          "coveragePct": 6.4,
+          "topicReadinessPct": 67,
+          "weightedScore": 245,
+          "topTopics": [
+            "Array",
+            "String",
+            "Hash Table",
+            "Depth-First Search",
+            "Two Pointers",
+            "Breadth-First Search"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Valid Palindrome II",
+              "slug": "valid-palindrome-ii",
+              "difficulty": "EASY",
+              "frequency": 95.6,
+              "topics": [
+                "Two Pointers",
+                "String",
+                "Greedy"
+              ]
+            },
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 85.9,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 84.7,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Merge Sorted Array",
+              "slug": "merge-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 82.8,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 81,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Remove Nth Node From End of List",
+              "slug": "remove-nth-node-from-end-of-list",
+              "difficulty": "MEDIUM",
+              "frequency": 62.5,
+              "topics": [
+                "Linked List",
+                "Two Pointers"
+              ]
+            },
+            {
+              "title": "Squares of a Sorted Array",
+              "slug": "squares-of-a-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 55.6,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Palindrome Linked List",
+              "slug": "palindrome-linked-list",
+              "difficulty": "EASY",
+              "frequency": 54.1,
+              "topics": [
+                "Linked List",
+                "Two Pointers",
+                "Stack",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Merge Two Sorted Lists",
+              "slug": "merge-two-sorted-lists",
+              "difficulty": "EASY",
+              "frequency": 52.7,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 51.8,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Anagram",
+              "slug": "valid-anagram",
+              "difficulty": "EASY",
+              "frequency": 47.1,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Contains Duplicate",
+              "slug": "contains-duplicate",
+              "difficulty": "EASY",
+              "frequency": 45.6,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Sorting"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "Minimum Remove to Make Valid Parentheses",
+              "slug": "minimum-remove-to-make-valid-parentheses",
+              "difficulty": "MEDIUM",
+              "frequency": 100,
+              "topics": [
+                "String",
+                "Stack"
+              ]
+            },
+            {
+              "title": "Valid Word Abbreviation",
+              "slug": "valid-word-abbreviation",
+              "difficulty": "EASY",
+              "frequency": 98,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Kth Largest Element in an Array",
+              "slug": "kth-largest-element-in-an-array",
+              "difficulty": "MEDIUM",
+              "frequency": 94.4,
+              "topics": [
+                "Array",
+                "Divide and Conquer",
+                "Sorting",
+                "Heap (Priority Queue)"
+              ]
+            },
+            {
+              "title": "Binary Tree Vertical Order Traversal",
+              "slug": "binary-tree-vertical-order-traversal",
+              "difficulty": "MEDIUM",
+              "frequency": 92.5,
+              "topics": [
+                "Hash Table",
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search"
+              ]
+            },
+            {
+              "title": "Diameter of Binary Tree",
+              "slug": "diameter-of-binary-tree",
+              "difficulty": "EASY",
+              "frequency": 89.6,
+              "topics": [
+                "Tree",
+                "Depth-First Search",
+                "Binary Tree",
+                "DP on Trees"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Microsoft",
+          "matchedCount": 13,
+          "totalProblems": 1345,
+          "coveragePct": 5.9,
+          "topicReadinessPct": 81,
+          "weightedScore": 235.1,
+          "topTopics": [
+            "Array",
+            "String",
+            "Hash Table",
+            "Dynamic Programming",
+            "Two Pointers",
+            "Sorting"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 100,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 81.6,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 73,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Merge Sorted Array",
+              "slug": "merge-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 71.4,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 70.4,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Merge Two Sorted Lists",
+              "slug": "merge-two-sorted-lists",
+              "difficulty": "EASY",
+              "frequency": 69.5,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Linked List Cycle",
+              "slug": "linked-list-cycle",
+              "difficulty": "EASY",
+              "frequency": 64.2,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Two Pointers",
+                "Floyd's Cycle Finding Algorithm"
+              ]
+            },
+            {
+              "title": "Valid Anagram",
+              "slug": "valid-anagram",
+              "difficulty": "EASY",
+              "frequency": 61.4,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Intersection of Two Linked Lists",
+              "slug": "intersection-of-two-linked-lists",
+              "difficulty": "EASY",
+              "frequency": 56,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Two Pointers"
+              ]
+            },
+            {
+              "title": "Contains Duplicate",
+              "slug": "contains-duplicate",
+              "difficulty": "EASY",
+              "frequency": 54.7,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Two Sum II - Input Array Is Sorted",
+              "slug": "two-sum-ii-input-array-is-sorted",
+              "difficulty": "MEDIUM",
+              "frequency": 50.1,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Binary Search"
+              ]
+            },
+            {
+              "title": "Remove Nth Node From End of List",
+              "slug": "remove-nth-node-from-end-of-list",
+              "difficulty": "MEDIUM",
+              "frequency": 50,
+              "topics": [
+                "Linked List",
+                "Two Pointers"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "LRU Cache",
+              "slug": "lru-cache",
+              "difficulty": "MEDIUM",
+              "frequency": 88.3,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Design",
+                "Doubly-Linked List"
+              ]
+            },
+            {
+              "title": "Subarray Sum Equals K",
+              "slug": "subarray-sum-equals-k",
+              "difficulty": "MEDIUM",
+              "frequency": 85.1,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Prefix Sum"
+              ]
+            },
+            {
+              "title": "Add Two Numbers",
+              "slug": "add-two-numbers",
+              "difficulty": "MEDIUM",
+              "frequency": 84.2,
+              "topics": [
+                "Linked List",
+                "Math",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Number of Islands",
+              "slug": "number-of-islands",
+              "difficulty": "MEDIUM",
+              "frequency": 83.8,
+              "topics": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find"
+              ]
+            },
+            {
+              "title": "Merge Intervals",
+              "slug": "merge-intervals",
+              "difficulty": "MEDIUM",
+              "frequency": 83.2,
+              "topics": [
+                "Array",
+                "Sorting",
+                "Quicksort"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Apple",
+          "matchedCount": 13,
+          "totalProblems": 277,
+          "coveragePct": 5.9,
+          "topicReadinessPct": 71,
+          "weightedScore": 204.8,
+          "topTopics": [
+            "Array",
+            "String",
+            "Hash Table",
+            "Two Pointers",
+            "Dynamic Programming",
+            "Design"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 80.9,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 80,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Merge Two Sorted Lists",
+              "slug": "merge-two-sorted-lists",
+              "difficulty": "EASY",
+              "frequency": 68.4,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 65.4,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 57.4,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Merge Sorted Array",
+              "slug": "merge-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 39.8,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Middle of the Linked List",
+              "slug": "middle-of-the-linked-list",
+              "difficulty": "EASY",
+              "frequency": 33.6,
+              "topics": [
+                "Linked List",
+                "Two Pointers"
+              ]
+            },
+            {
+              "title": "Remove Nth Node From End of List",
+              "slug": "remove-nth-node-from-end-of-list",
+              "difficulty": "MEDIUM",
+              "frequency": 33,
+              "topics": [
+                "Linked List",
+                "Two Pointers"
+              ]
+            },
+            {
+              "title": "Contains Duplicate",
+              "slug": "contains-duplicate",
+              "difficulty": "EASY",
+              "frequency": 29.2,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Reverse String",
+              "slug": "reverse-string",
+              "difficulty": "EASY",
+              "frequency": 24.5,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Design Linked List",
+              "slug": "design-linked-list",
+              "difficulty": "MEDIUM",
+              "frequency": 24.1,
+              "topics": [
+                "Linked List",
+                "Design"
+              ]
+            },
+            {
+              "title": "Remove Linked List Elements",
+              "slug": "remove-linked-list-elements",
+              "difficulty": "EASY",
+              "frequency": 17.3,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "LRU Cache",
+              "slug": "lru-cache",
+              "difficulty": "MEDIUM",
+              "frequency": 100,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Design",
+                "Doubly-Linked List"
+              ]
+            },
+            {
+              "title": "Merge Intervals",
+              "slug": "merge-intervals",
+              "difficulty": "MEDIUM",
+              "frequency": 82.6,
+              "topics": [
+                "Array",
+                "Sorting",
+                "Quicksort"
+              ]
+            },
+            {
+              "title": "Design Hit Counter",
+              "slug": "design-hit-counter",
+              "difficulty": "MEDIUM",
+              "frequency": 79,
+              "topics": [
+                "Array",
+                "Binary Search",
+                "Design",
+                "Queue"
+              ]
+            },
+            {
+              "title": "Number of Islands",
+              "slug": "number-of-islands",
+              "difficulty": "MEDIUM",
+              "frequency": 74.6,
+              "topics": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find"
+              ]
+            },
+            {
+              "title": "Valid Sudoku",
+              "slug": "valid-sudoku",
+              "difficulty": "MEDIUM",
+              "frequency": 74.5,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Matrix"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Oracle",
+          "matchedCount": 10,
+          "totalProblems": 271,
+          "coveragePct": 4.5,
+          "topicReadinessPct": 64,
+          "weightedScore": 156,
+          "topTopics": [
+            "Array",
+            "String",
+            "Hash Table",
+            "Sorting",
+            "Dynamic Programming",
+            "Breadth-First Search"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 70.3,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 66.5,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Valid Anagram",
+              "slug": "valid-anagram",
+              "difficulty": "EASY",
+              "frequency": 51.2,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 46.5,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 46.2,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Merge Strings Alternately",
+              "slug": "merge-strings-alternately",
+              "difficulty": "EASY",
+              "frequency": 30.6,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Two Sum II - Input Array Is Sorted",
+              "slug": "two-sum-ii-input-array-is-sorted",
+              "difficulty": "MEDIUM",
+              "frequency": 25.2,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Binary Search"
+              ]
+            },
+            {
+              "title": "Merge Two Sorted Lists",
+              "slug": "merge-two-sorted-lists",
+              "difficulty": "EASY",
+              "frequency": 24.4,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Remove Duplicates from Sorted List",
+              "slug": "remove-duplicates-from-sorted-list",
+              "difficulty": "EASY",
+              "frequency": 19.7,
+              "topics": [
+                "Linked List"
+              ]
+            },
+            {
+              "title": "Linked List Cycle",
+              "slug": "linked-list-cycle",
+              "difficulty": "EASY",
+              "frequency": 19.1,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Two Pointers",
+                "Floyd's Cycle Finding Algorithm"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "LRU Cache",
+              "slug": "lru-cache",
+              "difficulty": "MEDIUM",
+              "frequency": 100,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Design",
+                "Doubly-Linked List"
+              ]
+            },
+            {
+              "title": "Number of Islands",
+              "slug": "number-of-islands",
+              "difficulty": "MEDIUM",
+              "frequency": 83.8,
+              "topics": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find"
+              ]
+            },
+            {
+              "title": "Longest Substring Without Repeating Characters",
+              "slug": "longest-substring-without-repeating-characters",
+              "difficulty": "MEDIUM",
+              "frequency": 79.8,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sliding Window"
+              ]
+            },
+            {
+              "title": "Meeting Rooms II",
+              "slug": "meeting-rooms-ii",
+              "difficulty": "MEDIUM",
+              "frequency": 78.5,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Greedy",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Maximize Value of Function in a Ball Passing Game",
+              "slug": "maximize-value-of-function-in-a-ball-passing-game",
+              "difficulty": "HARD",
+              "frequency": 75.2,
+              "topics": [
+                "Array",
+                "Dynamic Programming",
+                "Bit Manipulation"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Cisco",
+          "matchedCount": 8,
+          "totalProblems": 78,
+          "coveragePct": 10.3,
+          "topicReadinessPct": 83,
+          "weightedScore": 126.4,
+          "topTopics": [
+            "Array",
+            "String",
+            "Hash Table",
+            "Two Pointers",
+            "Math",
+            "Dynamic Programming"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Linked List Cycle",
+              "slug": "linked-list-cycle",
+              "difficulty": "EASY",
+              "frequency": 49.4,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Two Pointers",
+                "Floyd's Cycle Finding Algorithm"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 43.8,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 41.2,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Middle of the Linked List",
+              "slug": "middle-of-the-linked-list",
+              "difficulty": "EASY",
+              "frequency": 40,
+              "topics": [
+                "Linked List",
+                "Two Pointers"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 27.4,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 23.9,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Anagram",
+              "slug": "valid-anagram",
+              "difficulty": "EASY",
+              "frequency": 23.3,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Merge Sorted Array",
+              "slug": "merge-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 7.7,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "Collect Coins in a Tree",
+              "slug": "collect-coins-in-a-tree",
+              "difficulty": "HARD",
+              "frequency": 100,
+              "topics": [
+                "Array",
+                "Tree",
+                "Graph Theory",
+                "Topological Sort"
+              ]
+            },
+            {
+              "title": "Minimum Cost to Make Array Equal",
+              "slug": "minimum-cost-to-make-array-equal",
+              "difficulty": "HARD",
+              "frequency": 84.3,
+              "topics": [
+                "Array",
+                "Binary Search",
+                "Greedy",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Word Search II",
+              "slug": "word-search-ii",
+              "difficulty": "HARD",
+              "frequency": 84.1,
+              "topics": [
+                "Array",
+                "String",
+                "Backtracking",
+                "Trie"
+              ]
+            },
+            {
+              "title": "Sum of k-Mirror Numbers",
+              "slug": "sum-of-k-mirror-numbers",
+              "difficulty": "HARD",
+              "frequency": 83.7,
+              "topics": [
+                "Math",
+                "Enumeration"
+              ]
+            },
+            {
+              "title": "Number of Valid Words in a Sentence",
+              "slug": "number-of-valid-words-in-a-sentence",
+              "difficulty": "EASY",
+              "frequency": 83,
+              "topics": [
+                "String"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Visa",
+          "matchedCount": 7,
+          "totalProblems": 143,
+          "coveragePct": 4.9,
+          "topicReadinessPct": 65,
+          "weightedScore": 113.7,
+          "topTopics": [
+            "Array",
+            "String",
+            "Hash Table",
+            "Dynamic Programming",
+            "Sorting",
+            "Greedy"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 71.3,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 63,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 42.7,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Merge Two Sorted Lists",
+              "slug": "merge-two-sorted-lists",
+              "difficulty": "EASY",
+              "frequency": 34.8,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 30,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Contains Duplicate",
+              "slug": "contains-duplicate",
+              "difficulty": "EASY",
+              "frequency": 19,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Valid Anagram",
+              "slug": "valid-anagram",
+              "difficulty": "EASY",
+              "frequency": 13.3,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "Text Justification",
+              "slug": "text-justification",
+              "difficulty": "HARD",
+              "frequency": 100,
+              "topics": [
+                "Array",
+                "String",
+                "Simulation"
+              ]
+            },
+            {
+              "title": "Split the Array",
+              "slug": "split-the-array",
+              "difficulty": "EASY",
+              "frequency": 95.8,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Counting"
+              ]
+            },
+            {
+              "title": "Maximum Number of Events That Can Be Attended",
+              "slug": "maximum-number-of-events-that-can-be-attended",
+              "difficulty": "MEDIUM",
+              "frequency": 94.6,
+              "topics": [
+                "Array",
+                "Greedy",
+                "Sorting",
+                "Heap (Priority Queue)"
+              ]
+            },
+            {
+              "title": "Create Target Array in the Given Order",
+              "slug": "create-target-array-in-the-given-order",
+              "difficulty": "EASY",
+              "frequency": 92.7,
+              "topics": [
+                "Array",
+                "Simulation"
+              ]
+            },
+            {
+              "title": "Divisor Game",
+              "slug": "divisor-game",
+              "difficulty": "EASY",
+              "frequency": 91.4,
+              "topics": [
+                "Math",
+                "Dynamic Programming",
+                "Brainteaser",
+                "Game Theory"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Goldman Sachs",
+          "matchedCount": 7,
+          "totalProblems": 240,
+          "coveragePct": 3.2,
+          "topicReadinessPct": 72,
+          "weightedScore": 104.5,
+          "topTopics": [
+            "Array",
+            "String",
+            "Dynamic Programming",
+            "Hash Table",
+            "Sorting",
+            "Binary Search"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 34.7,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 32.3,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Merge Sorted Array",
+              "slug": "merge-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 23.6,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 20,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Linked List Cycle",
+              "slug": "linked-list-cycle",
+              "difficulty": "EASY",
+              "frequency": 19.7,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Two Pointers",
+                "Floyd's Cycle Finding Algorithm"
+              ]
+            },
+            {
+              "title": "Reverse String",
+              "slug": "reverse-string",
+              "difficulty": "EASY",
+              "frequency": 19,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Intersection of Two Linked Lists",
+              "slug": "intersection-of-two-linked-lists",
+              "difficulty": "EASY",
+              "frequency": 15.6,
+              "topics": [
+                "Hash Table",
+                "Linked List",
+                "Two Pointers"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "Trapping Rain Water",
+              "slug": "trapping-rain-water",
+              "difficulty": "HARD",
+              "frequency": 100,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Dynamic Programming",
+                "Stack"
+              ]
+            },
+            {
+              "title": "First Unique Character in a String",
+              "slug": "first-unique-character-in-a-string",
+              "difficulty": "EASY",
+              "frequency": 75.6,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Queue",
+                "Counting"
+              ]
+            },
+            {
+              "title": "Median of Two Sorted Arrays",
+              "slug": "median-of-two-sorted-arrays",
+              "difficulty": "HARD",
+              "frequency": 74.3,
+              "topics": [
+                "Array",
+                "Binary Search",
+                "Divide and Conquer"
+              ]
+            },
+            {
+              "title": "High Five",
+              "slug": "high-five",
+              "difficulty": "EASY",
+              "frequency": 73.8,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Sorting",
+                "Heap (Priority Queue)"
+              ]
+            },
+            {
+              "title": "Fraction to Recurring Decimal",
+              "slug": "fraction-to-recurring-decimal",
+              "difficulty": "MEDIUM",
+              "frequency": 71.4,
+              "topics": [
+                "Hash Table",
+                "Math",
+                "String"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Uber",
+          "matchedCount": 6,
+          "totalProblems": 326,
+          "coveragePct": 2.7,
+          "topicReadinessPct": 56,
+          "weightedScore": 118.2,
+          "topTopics": [
+            "Array",
+            "Hash Table",
+            "String",
+            "Breadth-First Search",
+            "Depth-First Search",
+            "Matrix"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Squares of a Sorted Array",
+              "slug": "squares-of-a-sorted-array",
+              "difficulty": "EASY",
+              "frequency": 89.1,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Valid Anagram",
+              "slug": "valid-anagram",
+              "difficulty": "EASY",
+              "frequency": 71.7,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 71.2,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Merge Strings Alternately",
+              "slug": "merge-strings-alternately",
+              "difficulty": "EASY",
+              "frequency": 70.5,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 69.5,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 69.5,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "First Unique Number",
+              "slug": "first-unique-number",
+              "difficulty": "MEDIUM",
+              "frequency": 100,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Design",
+                "Queue"
+              ]
+            },
+            {
+              "title": "Alien Dictionary",
+              "slug": "alien-dictionary",
+              "difficulty": "HARD",
+              "frequency": 99.9,
+              "topics": [
+                "Array",
+                "String",
+                "Depth-First Search",
+                "Breadth-First Search"
+              ]
+            },
+            {
+              "title": "Bus Routes",
+              "slug": "bus-routes",
+              "difficulty": "HARD",
+              "frequency": 99.6,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Breadth-First Search"
+              ]
+            },
+            {
+              "title": "Number of Islands II",
+              "slug": "number-of-islands-ii",
+              "difficulty": "HARD",
+              "frequency": 98.7,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Union-Find"
+              ]
+            },
+            {
+              "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+              "slug": "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
+              "difficulty": "MEDIUM",
+              "frequency": 96.4,
+              "topics": [
+                "Array",
+                "Queue",
+                "Sliding Window",
+                "Heap (Priority Queue)"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Adobe",
+          "matchedCount": 5,
+          "totalProblems": 134,
+          "coveragePct": 3.7,
+          "topicReadinessPct": 78,
+          "weightedScore": 101,
+          "topTopics": [
+            "Array",
+            "String",
+            "Hash Table",
+            "Math",
+            "Dynamic Programming",
+            "Sorting"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 98.3,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Reverse Linked List",
+              "slug": "reverse-linked-list",
+              "difficulty": "EASY",
+              "frequency": 96.3,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 52.3,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Merge Two Sorted Lists",
+              "slug": "merge-two-sorted-lists",
+              "difficulty": "EASY",
+              "frequency": 41.2,
+              "topics": [
+                "Linked List",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 27.3,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "Longest Substring Without Repeating Characters",
+              "slug": "longest-substring-without-repeating-characters",
+              "difficulty": "MEDIUM",
+              "frequency": 100,
+              "topics": [
+                "Hash Table",
+                "String",
+                "Sliding Window"
+              ]
+            },
+            {
+              "title": "Majority Element",
+              "slug": "majority-element",
+              "difficulty": "EASY",
+              "frequency": 97.3,
+              "topics": [
+                "Array",
+                "Hash Table",
+                "Divide and Conquer",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Smallest Range II",
+              "slug": "smallest-range-ii",
+              "difficulty": "MEDIUM",
+              "frequency": 96.8,
+              "topics": [
+                "Array",
+                "Math",
+                "Greedy",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Add Two Numbers",
+              "slug": "add-two-numbers",
+              "difficulty": "MEDIUM",
+              "frequency": 95.5,
+              "topics": [
+                "Linked List",
+                "Math",
+                "Recursion"
+              ]
+            },
+            {
+              "title": "Climbing Stairs",
+              "slug": "climbing-stairs",
+              "difficulty": "EASY",
+              "frequency": 95.2,
+              "topics": [
+                "Math",
+                "Dynamic Programming",
+                "Memoization"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Walmart Labs",
+          "matchedCount": 4,
+          "totalProblems": 121,
+          "coveragePct": 3.3,
+          "topicReadinessPct": 81,
+          "weightedScore": 89.5,
+          "topTopics": [
+            "Array",
+            "String",
+            "Hash Table",
+            "Two Pointers",
+            "Sorting",
+            "Dynamic Programming"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Middle of the Linked List",
+              "slug": "middle-of-the-linked-list",
+              "difficulty": "EASY",
+              "frequency": 100,
+              "topics": [
+                "Linked List",
+                "Two Pointers"
+              ]
+            },
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 85.7,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 54.7,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 51.8,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "Divide Intervals Into Minimum Number of Groups",
+              "slug": "divide-intervals-into-minimum-number-of-groups",
+              "difficulty": "MEDIUM",
+              "frequency": 99.4,
+              "topics": [
+                "Array",
+                "Two Pointers",
+                "Greedy",
+                "Sorting"
+              ]
+            },
+            {
+              "title": "Number of Ways to Separate Numbers",
+              "slug": "number-of-ways-to-separate-numbers",
+              "difficulty": "HARD",
+              "frequency": 98.7,
+              "topics": [
+                "String",
+                "Dynamic Programming",
+                "Prefix Sum"
+              ]
+            },
+            {
+              "title": "The Winner University",
+              "slug": "the-winner-university",
+              "difficulty": "EASY",
+              "frequency": 98.7,
+              "topics": [
+                "Database"
+              ]
+            },
+            {
+              "title": "Count Good Triplets in an Array",
+              "slug": "count-good-triplets-in-an-array",
+              "difficulty": "HARD",
+              "frequency": 98.7,
+              "topics": [
+                "Array",
+                "Binary Search",
+                "Divide and Conquer",
+                "Binary Indexed Tree"
+              ]
+            },
+            {
+              "title": "Minimum Number of Operations to Make Arrays Similar",
+              "slug": "minimum-number-of-operations-to-make-arrays-similar",
+              "difficulty": "HARD",
+              "frequency": 98.7,
+              "topics": [
+                "Array",
+                "Greedy",
+                "Sorting"
+              ]
+            }
+          ]
+        },
+        {
+          "company": "Intuit",
+          "matchedCount": 3,
+          "totalProblems": 51,
+          "coveragePct": 5.9,
+          "topicReadinessPct": 64,
+          "weightedScore": 61.3,
+          "topTopics": [
+            "Array",
+            "Dynamic Programming",
+            "String",
+            "Breadth-First Search",
+            "Sorting",
+            "Hash Table"
+          ],
+          "matchedProblems": [
+            {
+              "title": "Valid Parentheses",
+              "slug": "valid-parentheses",
+              "difficulty": "EASY",
+              "frequency": 95.9,
+              "topics": [
+                "String",
+                "Stack",
+                "Bracket Sequences"
+              ]
+            },
+            {
+              "title": "Valid Palindrome",
+              "slug": "valid-palindrome",
+              "difficulty": "EASY",
+              "frequency": 33,
+              "topics": [
+                "Two Pointers",
+                "String"
+              ]
+            },
+            {
+              "title": "Two Sum",
+              "slug": "two-sum",
+              "difficulty": "EASY",
+              "frequency": 24.5,
+              "topics": [
+                "Array",
+                "Hash Table"
+              ]
+            }
+          ],
+          "nextTargets": [
+            {
+              "title": "Dungeon Game",
+              "slug": "dungeon-game",
+              "difficulty": "HARD",
+              "frequency": 100,
+              "topics": [
+                "Array",
+                "Dynamic Programming",
+                "Matrix"
+              ]
+            },
+            {
+              "title": "Count Islands With Total Value Divisible by K",
+              "slug": "count-islands-with-total-value-divisible-by-k",
+              "difficulty": "MEDIUM",
+              "frequency": 97.6,
+              "topics": [
+                "Array",
+                "Depth-First Search",
+                "Breadth-First Search",
+                "Union-Find"
+              ]
+            },
+            {
+              "title": "Maximum Difference Score in a Grid",
+              "slug": "maximum-difference-score-in-a-grid",
+              "difficulty": "MEDIUM",
+              "frequency": 97.4,
+              "topics": [
+                "Array",
+                "Dynamic Programming",
+                "Matrix"
+              ]
+            },
+            {
+              "title": "Most Profitable Path in a Tree",
+              "slug": "most-profitable-path-in-a-tree",
+              "difficulty": "MEDIUM",
+              "frequency": 96.9,
+              "topics": [
+                "Array",
+                "Tree",
+                "Depth-First Search",
+                "Breadth-First Search"
+              ]
+            },
+            {
+              "title": "Maximum Product of Three Numbers",
+              "slug": "maximum-product-of-three-numbers",
+              "difficulty": "EASY",
+              "frequency": 96,
+              "topics": [
+                "Array",
+                "Math",
+                "Sorting"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "recentSolved": [
       {
         "title": "Remove Nth Node From End of List",

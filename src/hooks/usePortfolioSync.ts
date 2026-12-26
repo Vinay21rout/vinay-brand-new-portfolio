@@ -21,6 +21,50 @@ export interface GitHubRepoItem {
   fork: boolean;
 }
 
+export interface TopicStat {
+  tag: string;
+  count: number;
+  tier: 'fundamental' | 'intermediate' | 'advanced';
+}
+
+export interface CalendarDay {
+  date: string;
+  count: number;
+}
+
+export interface WeeklyVelocityPoint {
+  label: string;
+  submissions: number;
+}
+
+export interface CompanyProblemRef {
+  title: string;
+  slug: string;
+  difficulty: string;
+  frequency: number;
+  topics: string[];
+}
+
+export interface CompanyProgressItem {
+  company: string;
+  matchedCount: number;
+  totalProblems: number;
+  coveragePct: number;
+  topicReadinessPct: number;
+  weightedScore: number;
+  topTopics: string[];
+  matchedProblems: CompanyProblemRef[];
+  nextTargets: CompanyProblemRef[];
+}
+
+export interface CompanyAnalysis {
+  sourceRepo: string;
+  companiesAnalyzed: number;
+  trackedSolvedCount: number;
+  topCompany: CompanyProgressItem | null;
+  companies: CompanyProgressItem[];
+}
+
 export interface LeetCodeState {
   username: string;
   ranking: number;
@@ -32,6 +76,14 @@ export interface LeetCodeState {
   medium: { solved: number; submissions: number; totalPool: number };
   hard: { solved: number; submissions: number; totalPool: number };
   skillTags: string[];
+  knownSolvedSlugs?: string[];
+  topicBreakdown?: TopicStat[];
+  calendarAnalytics?: {
+    days: CalendarDay[];
+    weeklyVelocity: WeeklyVelocityPoint[];
+    totalCalendarSubmissions: number;
+  };
+  companyAnalysis?: CompanyAnalysis;
   recentSolved: LeetCodeRecent[];
 }
 
@@ -78,7 +130,7 @@ const DEFAULT_LINKEDIN: LinkedInProfileState = {
 };
 
 export function usePortfolioSync(username = 'Vinay21rout'): PortfolioSyncState {
-  const [publicReposCount, setPublicReposCount] = useState(30);
+  const [publicReposCount, setPublicReposCount] = useState(31);
   const [avatarUrl, setAvatarUrl] = useState(PROFILE.avatarUrl);
   const [repos, setRepos] = useState<GitHubRepoItem[]>([]);
   const [leetcode, setLeetcode] = useState<LeetCodeState>(LEETCODE_SNAPSHOT);
@@ -182,7 +234,7 @@ export function usePortfolioSync(username = 'Vinay21rout'): PortfolioSyncState {
       try {
         const [uRes, rRes] = await Promise.all([
           fetch(`https://api.github.com/users/${username}`),
-          fetch(`https://api.github.com/users/${username}/repos?per_page=30&sort=updated`),
+          fetch(`https://api.github.com/users/${username}/repos?per_page=100&sort=updated`),
         ]);
         if (uRes.ok && rRes.ok) {
           const u = (await uRes.json()) as { public_repos?: number; avatar_url?: string };
