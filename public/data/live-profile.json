@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T21:09:49.241Z",
+  "syncedAt": "2026-12-27T03:05:02.247Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -507,10 +507,6 @@
     "calendarAnalytics": {
       "days": [
         {
-          "date": "2026-09-06",
-          "count": 0
-        },
-        {
           "date": "2026-09-07",
           "count": 0
         },
@@ -953,39 +949,43 @@
         {
           "date": "2026-12-26",
           "count": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ],
       "weeklyVelocity": [
         {
-          "label": "11-01",
+          "label": "11-02",
           "submissions": 0
         },
         {
-          "label": "11-08",
+          "label": "11-09",
           "submissions": 4
         },
         {
-          "label": "11-15",
+          "label": "11-16",
           "submissions": 1
         },
         {
-          "label": "11-22",
+          "label": "11-23",
           "submissions": 0
         },
         {
-          "label": "11-29",
+          "label": "11-30",
           "submissions": 0
         },
         {
-          "label": "12-06",
-          "submissions": 6
+          "label": "12-07",
+          "submissions": 8
         },
         {
-          "label": "12-13",
-          "submissions": 21
+          "label": "12-14",
+          "submissions": 19
         },
         {
-          "label": "12-20",
+          "label": "12-21",
           "submissions": 2
         }
       ],
