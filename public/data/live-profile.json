@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-27T03:05:02.247Z",
+  "syncedAt": "2026-12-27T12:15:16.795Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -390,19 +390,19 @@
   },
   "leetcode": {
     "username": "Vinay21rout",
-    "ranking": 1825333,
+    "ranking": 1811613,
     "streak": 27,
-    "totalActiveDays": 55,
-    "totalSolved": 95,
-    "totalSubmissions": 199,
+    "totalActiveDays": 56,
+    "totalSolved": 96,
+    "totalSubmissions": 201,
     "easy": {
       "solved": 68,
       "submissions": 143,
       "totalPool": 870
     },
     "medium": {
-      "solved": 25,
-      "submissions": 51,
+      "solved": 26,
+      "submissions": 53,
       "totalPool": 1820
     },
     "hard": {
@@ -417,6 +417,7 @@
       "Frontend"
     ],
     "knownSolvedSlugs": [
+      "adding-spaces-to-a-string",
       "concatenation-of-array",
       "contains-duplicate",
       "count-the-digits-that-divide-a-number",
@@ -445,12 +446,12 @@
     "topicBreakdown": [
       {
         "tag": "Array",
-        "count": 52,
+        "count": 53,
         "tier": "fundamental"
       },
       {
         "tag": "Two Pointers",
-        "count": 22,
+        "count": 23,
         "tier": "fundamental"
       },
       {
@@ -460,7 +461,7 @@
       },
       {
         "tag": "String",
-        "count": 20,
+        "count": 21,
         "tier": "fundamental"
       },
       {
@@ -479,14 +480,14 @@
         "tier": "fundamental"
       },
       {
+        "tag": "Simulation",
+        "count": 9,
+        "tier": "fundamental"
+      },
+      {
         "tag": "Binary Search",
         "count": 9,
         "tier": "intermediate"
-      },
-      {
-        "tag": "Simulation",
-        "count": 8,
-        "tier": "fundamental"
       },
       {
         "tag": "Bit Manipulation",
@@ -952,7 +953,7 @@
         },
         {
           "date": "2026-12-27",
-          "count": 0
+          "count": 2
         }
       ],
       "weeklyVelocity": [
@@ -986,15 +987,15 @@
         },
         {
           "label": "12-21",
-          "submissions": 2
+          "submissions": 4
         }
       ],
-      "totalCalendarSubmissions": 280
+      "totalCalendarSubmissions": 282
     },
     "companyAnalysis": {
       "sourceRepo": "https://github.com/liquidslr/leetcode-company-wise-problems",
       "companiesAnalyzed": 23,
-      "trackedSolvedCount": 24,
+      "trackedSolvedCount": 25,
       "topCompany": {
         "company": "Bloomberg",
         "matchedCount": 16,
@@ -3572,6 +3573,12 @@
     },
     "recentSolved": [
       {
+        "title": "Adding Spaces to a String",
+        "slug": "adding-spaces-to-a-string",
+        "difficulty": "Accepted",
+        "topic": "Solved Dec 27"
+      },
+      {
         "title": "Remove Nth Node From End of List",
         "slug": "remove-nth-node-from-end-of-list",
         "difficulty": "Accepted",
@@ -3612,12 +3619,6 @@
         "slug": "remove-linked-list-elements",
         "difficulty": "Accepted",
         "topic": "Solved Dec 15"
-      },
-      {
-        "title": "Reverse Linked List",
-        "slug": "reverse-linked-list",
-        "difficulty": "Accepted",
-        "topic": "Solved Dec 14"
       }
     ]
   }
