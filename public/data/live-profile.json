@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T01:19:35.256Z",
+  "syncedAt": "2026-12-29T14:06:22.347Z",
   "sources": {
     "github": "live",
     "leetcode": "live",
@@ -390,9 +390,9 @@
   },
   "leetcode": {
     "username": "Vinay21rout",
-    "ranking": 1812451,
+    "ranking": 1813279,
     "streak": 27,
-    "totalActiveDays": 56,
+    "totalActiveDays": 57,
     "totalSolved": 96,
     "totalSubmissions": 201,
     "easy": {
@@ -953,7 +953,7 @@
         },
         {
           "date": "2026-12-29",
-          "count": 0
+          "count": 3
         }
       ],
       "weeklyVelocity": [
@@ -987,10 +987,10 @@
         },
         {
           "label": "12-23",
-          "submissions": 2
+          "submissions": 5
         }
       ],
-      "totalCalendarSubmissions": 282
+      "totalCalendarSubmissions": 285
     },
     "companyAnalysis": {
       "sourceRepo": "https://github.com/liquidslr/leetcode-company-wise-problems",
